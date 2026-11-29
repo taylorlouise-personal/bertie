@@ -1,33 +1,33 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "weather": {
   "condition": "cloudy",
-  "summary": "Partly cloudy",
-  "high": 73,
-  "low": 41,
-  "sunrise": "7:07",
+  "summary": "Cloudy",
+  "high": 64,
+  "low": 44,
+  "sunrise": "7:08",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today looks sunny and breezy with a high near 74. A dry cold front comes through Sunday, with a high near 65, gusty north winds and a chilly night near 38, so keep a sweater handy.",
-   "url": "https://weather.com/weather/weekend/l/Austin+Texas+78748?canonicalCityId=7ce298557b658f9a1c2ac575b0b43cc4",
-   "label": "The Weather Channel"
+   "text": "A cold front came through overnight with gusty winds and cooler air, and a Wind Advisory stays up until this afternoon. Temperatures behind the front fall to the mid-60s, so it's a good day for a sweater and a cozy seat indoors.",
+   "url": "https://www.kxan.com/weather/forecast/weekend-cold-front-brings-windy-cooler-weather/",
+   "label": "KXAN"
   },
   {
-   "text": "The Zilker Holiday Tree lighting is tomorrow, Sunday, Nov. 29, and it's free. Music starts at 5:15 pm and the tree is lit at 6 pm.",
-   "url": "https://austinfunforkids.com/austin-weekend-events-november-27-29-2026/",
-   "label": "Austin Fun for Kids"
+   "text": "The Zilker Holiday Tree lighting is tonight. Music from the Austin Civic Wind Ensemble starts at 5:15 pm, and the tree is lit at 6 pm. It's free to attend.",
+   "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
+   "label": "City of Austin Parks and Recreation"
   },
   {
-   "text": "Tonight, Saturday, Nov. 28, Hill Country Galleria in Bee Cave has its Light Up the Plaza holiday event from 5 to 8 pm.",
-   "url": "https://www.austinites101.com/blog/post/christmas-tree-lightings-happening-around-austin/",
-   "label": "Austinites101"
+   "text": "After tonight's lighting, the Zilker tree stays lit through Friday, Jan. 1. Downtown's Holiday Stroll and Capitol Tree Lighting is next Saturday, Dec. 5, from 5 to 8 pm, with the tree lit at 7 pm, and it's free.",
+   "url": "https://austinot.com/christmas-tree-lighting-austin",
+   "label": "AustinOT"
   },
   {
-   "text": "The Austin Trail of Lights returns to Zilker Park on Dec. 10–23. It's now in its 62nd year, with more than 2 million lights and 70 holiday displays.",
-   "url": "https://austinot.com/christmas-lights-austin",
+   "text": "The Austin Trail of Lights runs Dec. 10 to Dec. 23 this year, and some nights are free.",
+   "url": "https://austinot.com/austin-holiday-season-preview",
    "label": "AustinOT"
   }
  ],
@@ -66,20 +66,6 @@
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
      "linkLabel": "More information"
-    },
-    {
-     "title": "The Holiday Market at ZACH",
-     "start": "2026-11-28",
-     "end": "2026-11-28",
-     "when": "Saturday, Nov 28 · 3 to 7 pm",
-     "place": "The People's Plaza at ZACH, 202 S Lamar",
-     "blurb": "An open-air market of local makers on Small Business Saturday, right between the matinee and evening shows.",
-     "chips": [
-      "Free",
-      "Outdoors"
-     ],
-     "url": "https://www.zachtheater.org/plan-your-visit/the-market-at-zach/",
-     "linkLabel": "Details"
     },
     {
      "title": "The Holiday Market at ZACH",
@@ -484,7 +470,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Texas beat the Aggies and is headed to the SEC Championship Game",
+  "headline": "Texas beat the Aggies and will face Georgia for the SEC Championship",
   "last": {
    "us": "Texas",
    "usScore": 16,
@@ -494,11 +480,11 @@
   },
   "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
-   "Texas won the Lone Star Showdown at Kyle Field in College Station, 16 to 6, and finished the regular season at 10-2.",
-   "The win sends Texas to the SEC Championship Game against Georgia, the 35th and final one before the playoff grows next year.",
-   "Kicker Gianni Spetic made all three of his field goals, starting with a 54-yarder to open the scoring.",
-   "Texas is the first team since the AP poll began in 1936 to win road games at LSU, Tennessee and Texas A&M in the same season."
+   "Texas beat Texas A&M 16-6, which clinched the second spot in the SEC championship game, and finished the regular season 10-2.",
+   "It was a low-scoring game at Kyle Field, and Texas led 10-3 at halftime.",
+   "Texas is ranked No. 3 in the College Football Playoff rankings, and Georgia is on top of both polls.",
+   "Georgia beat Texas 22-19 in overtime in their 2024 title game, and the Longhorns are looking for their first SEC championship."
   ],
-  "url": "https://sports.yahoo.com/college-football/articles/no-3-texas-clinches-sec-043121644.html"
+  "url": "https://sports.yahoo.com/college-football/articles/buy-texas-vs-georgia-2026-040351016.html"
  }
 }
