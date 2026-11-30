@@ -1,34 +1,34 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 64,
-  "low": 44,
-  "sunrise": "7:08",
+  "condition": "sunny",
+  "summary": "Sunny and mild",
+  "high": 63,
+  "low": 37,
+  "sunrise": "7:09",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "A cold front came through overnight with gusty winds and cooler air, and a Wind Advisory stays up until this afternoon. Temperatures behind the front fall to the mid-60s, so it's a good day for a sweater and a cozy seat indoors.",
-   "url": "https://www.kxan.com/weather/forecast/weekend-cold-front-brings-windy-cooler-weather/",
+   "text": "Monday looks mild and dry, with a high around 65 and a low near 43. It warms up to the mid-70s on Tuesday.",
+   "url": "https://www.kvue.com/weather/",
+   "label": "KVUE"
+  },
+  {
+   "text": "Longhorn Lights at the University of Texas South Mall are on from 5 to 10 pm every night through Friday, Jan. 1. Guadalupe Street is a pretty place to see the holiday lights.",
+   "url": "https://www.kxan.com/central-texas/central-texas-holiday-events-2026/",
    "label": "KXAN"
   },
   {
-   "text": "The Zilker Holiday Tree lighting is tonight. Music from the Austin Civic Wind Ensemble starts at 5:15 pm, and the tree is lit at 6 pm. It's free to attend.",
-   "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
-   "label": "City of Austin Parks and Recreation"
+   "text": "Downtown's Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 pm on Congress Avenue. It has live music and a community sing-along, the Capitol tree is lit at 7 pm, and it's free.",
+   "url": "https://www.statesman.com/entertainment/article/austin-holiday-lights-displays-2026-22552439.php",
+   "label": "Austin American-Statesman"
   },
   {
-   "text": "After tonight's lighting, the Zilker tree stays lit through Friday, Jan. 1. Downtown's Holiday Stroll and Capitol Tree Lighting is next Saturday, Dec. 5, from 5 to 8 pm, with the tree lit at 7 pm, and it's free.",
-   "url": "https://austinot.com/christmas-tree-lighting-austin",
-   "label": "AustinOT"
-  },
-  {
-   "text": "The Austin Trail of Lights runs Dec. 10 to Dec. 23 this year, and some nights are free.",
-   "url": "https://austinot.com/austin-holiday-season-preview",
-   "label": "AustinOT"
+   "text": "For a night of theater, Penfold Theatre Company's \"Every Christmas Story Ever Told (And Then Some!)\" plays on several dates from Dec. 4 to Dec. 27.",
+   "url": "https://austin.beyondthenest.com/content/101-ideas-holiday-family-fun-austin",
+   "label": "Beyond the Nest"
   }
  ],
  "sections": [
@@ -38,21 +38,6 @@
    "icon": "lamp",
    "subtitle": "Easy outings around town",
    "items": [
-    {
-     "title": "Zilker Holiday Tree Lighting",
-     "start": "2026-11-29",
-     "end": "2026-11-29",
-     "when": "Sunday, Nov 29 · lighting at 6 pm (music from 5:15)",
-     "place": "Zilker Park, 2100 Barton Springs Rd",
-     "blurb": "The 60th lighting of Austin's tree of lights, with the Austin Civic Wind Ensemble playing beforehand.",
-     "chips": [
-      "Free",
-      "Outdoors",
-      "Free parking"
-     ],
-     "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
-     "linkLabel": "More information"
-    },
     {
      "title": "See the Zilker Tree on a quiet night",
      "start": "2026-11-30",
@@ -66,6 +51,21 @@
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
      "linkLabel": "More information"
+    },
+    {
+     "title": "The Muppet Christmas Carol, with snow",
+     "start": "2026-12-06",
+     "end": "2026-12-06",
+     "when": "Sunday, Dec 6 · 12:30 and 3 pm",
+     "place": "Texas Spirit Theater, Bullock Texas State History Museum, 1800 N Congress",
+     "blurb": "Jim Henson's Muppets tell Scrooge's story from a comfy theater seat, with snow-flurry effects. It's also the Bullock's free-admission first Sunday for the galleries.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Family favorite"
+     ],
+     "url": "https://tickets.thestoryoftexas.com/mainstore?vid=0",
+     "linkLabel": "Tickets & times"
     },
     {
      "title": "The Holiday Market at ZACH",
@@ -94,6 +94,21 @@
      ],
      "url": "https://www.zachtheater.org/plan-your-visit/the-market-at-zach/",
      "linkLabel": "Details"
+    },
+    {
+     "title": "Free Day at Zilker Botanical Garden",
+     "start": "2026-12-26",
+     "end": "2026-12-26",
+     "when": "Saturday, Dec 26 · 9 am to 5 pm",
+     "place": "Zilker Botanical Garden, 2220 Barton Springs Rd",
+     "blurb": "A free day to wander the garden paths at your own pace, a quiet treat after the Christmas rush.",
+     "chips": [
+      "Free",
+      "Outdoors",
+      "Garden"
+     ],
+     "url": "https://www.austintexas.gov/watershed-protection/events/free-day-zilker-botanical-garden-0",
+     "linkLabel": "More information"
     }
    ]
   },
@@ -158,6 +173,21 @@
      ],
      "url": "https://www.metopera.org/season/in-cinemas/2026-27-season/samson-et-dalila/",
      "linkLabel": "Find a theater"
+    },
+    {
+     "title": "White Christmas, with snow effects",
+     "start": "2026-12-09",
+     "end": "2026-12-17",
+     "when": "Wed Dec 9, Sun Dec 13 and Thu Dec 17 · 7 pm",
+     "place": "The State Theatre, downtown (Paramount programming)",
+     "blurb": "The beloved 1954 Christmas film on the big screen, with special effects including falling snow.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Classic film"
+     ],
+     "url": "https://www.austintheatre.org/learn-engage/family-series/",
+     "linkLabel": "Tickets & times"
     },
     {
      "title": "Kat Edmonson: Have Your Merry Christmas With Me",
@@ -305,6 +335,21 @@
      "linkLabel": "Tickets"
     },
     {
+     "title": "Early Music Ensemble",
+     "start": "2026-12-07",
+     "end": "2026-12-07",
+     "when": "Monday, Dec 7 · 7:30 pm",
+     "place": "Recital Studio, Music Building, UT campus",
+     "blurb": "A quiet evening of early music from UT's Butler School of Music students, free to attend.",
+     "chips": [
+      "Free",
+      "Concert",
+      "Indoors"
+     ],
+     "url": "https://calendar.utexas.edu/music_recital",
+     "linkLabel": "Details"
+    },
+    {
      "title": "Holiday in Blue with the U.S. Air Force Band of the West",
      "start": "2026-12-11",
      "end": "2026-12-11",
@@ -368,6 +413,21 @@
      ],
      "url": "https://smithsonianassociates.org/ticketing/online/",
      "linkLabel": "Details"
+    },
+    {
+     "title": "Age Well: Happiness, Health & the Arts",
+     "start": "2026-12-03",
+     "end": "2026-12-03",
+     "when": "Thursday, Dec 3 · 1 pm Central (about an hour)",
+     "place": "Online, from Road Scholar",
+     "blurb": "A free live lecture and Q&A on how enjoying the arts is good for our health, a fitting topic for a theater and museum lover.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.roadscholar.org/collections/online-lectures/free/",
+     "linkLabel": "Sign up"
     },
     {
      "title": "Picasso, Miró, Dalí: Artists' Books",
@@ -480,11 +540,12 @@
   },
   "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
-   "Texas beat Texas A&M 16-6, which clinched the second spot in the SEC championship game, and finished the regular season 10-2.",
-   "It was a low-scoring game at Kyle Field, and Texas led 10-3 at halftime.",
-   "Texas is ranked No. 3 in the College Football Playoff rankings, and Georgia is on top of both polls.",
-   "Georgia beat Texas 22-19 in overtime in their 2024 title game, and the Longhorns are looking for their first SEC championship."
+   "Texas beat Texas A&M 16-6 on Friday night in College Station. That wins the Lone Star Showdown and sends the Longhorns to the SEC title game.",
+   "Texas finished the regular season 10-2 and has now won six games in a row.",
+   "Texas led early. Arch Manning threw a 3-yard touchdown pass to Coleman to make it 10-0.",
+   "Georgia is ranked No. 1 and Texas is No. 3. Georgia beat Texas 22-19 in overtime in the 2024 title game, so the Longhorns will be looking for a little payback.",
+   "This is the last SEC Championship Game ever, because the College Football Playoff grows to 24 teams next year."
   ],
-  "url": "https://sports.yahoo.com/college-football/articles/buy-texas-vs-georgia-2026-040351016.html"
+  "url": "https://www.burntorangenation.com/texas-longhorns-football/107967/texas-longhorns-georgia-bulldogs-sec-championship-game"
  }
 }
