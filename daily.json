@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "weather": {
   "condition": "sunny",
   "summary": "Sunny and mild",
@@ -11,14 +11,14 @@
  },
  "austinToday": [
   {
-   "text": "Monday looks mild and dry, with a high around 65 and a low near 43. It warms up to the mid-70s on Tuesday.",
-   "url": "https://www.kvue.com/weather/",
-   "label": "KVUE"
+   "text": "Tuesday starts cool, with lows in the low 40s, then warms to a high near 73 under mixed sun and clouds. Wednesday is warmer still, and stormy weather is expected on Thursday, so Tuesday and Wednesday are the best days to be out.",
+   "url": "https://www.statesman.com/weather/article/austin-weather-dry-warm-december-22556403.php",
+   "label": "Austin American-Statesman"
   },
   {
-   "text": "Longhorn Lights at the University of Texas South Mall are on from 5 to 10 pm every night through Friday, Jan. 1. Guadalupe Street is a pretty place to see the holiday lights.",
-   "url": "https://www.kxan.com/central-texas/central-texas-holiday-events-2026/",
-   "label": "KXAN"
+   "text": "Fairmont Austin is lighting its holiday tree tonight, Tuesday, Dec. 1, from 6 to 8:30 pm at 101 Red River. It's free, and it benefits Dell Children's Medical Center.",
+   "url": "https://calendar.austinchronicle.com/austin/EventSearch?eventCategory=12198186",
+   "label": "The Austin Chronicle"
   },
   {
    "text": "Downtown's Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 pm on Congress Avenue. It has live music and a community sing-along, the Capitol tree is lit at 7 pm, and it's free.",
@@ -530,7 +530,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Texas beat the Aggies and will face Georgia for the SEC Championship",
+  "headline": "Longhorns get ready for Georgia in the final SEC Championship Game on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 16,
@@ -540,12 +540,11 @@
   },
   "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
-   "Texas beat Texas A&M 16-6 on Friday night in College Station. That wins the Lone Star Showdown and sends the Longhorns to the SEC title game.",
-   "Texas finished the regular season 10-2 and has now won six games in a row.",
-   "Texas led early. Arch Manning threw a 3-yard touchdown pass to Coleman to make it 10-0.",
-   "Georgia is ranked No. 1 and Texas is No. 3. Georgia beat Texas 22-19 in overtime in the 2024 title game, so the Longhorns will be looking for a little payback.",
-   "This is the last SEC Championship Game ever, because the College Football Playoff grows to 24 teams next year."
+   "Texas beat Texas A&M 16-6 on Friday night in College Station. That sent the Longhorns to the SEC title game, and they have now won six games in a row.",
+   "Georgia is ranked No. 1 and Texas is No. 3. Georgia beat Texas 22-19 in overtime in the 2024 title game, so the Longhorns would love a little payback.",
+   "Texas is 5-0 against ranked teams this year. Georgia is favored by about 9 and a half points, so the Longhorns would be the underdogs.",
+   "The winner is guaranteed a top-four spot and a first-round playoff bye. This is also the last SEC Championship Game ever, because the playoff grows to 24 teams."
   ],
-  "url": "https://www.burntorangenation.com/texas-longhorns-football/107967/texas-longhorns-georgia-bulldogs-sec-championship-game"
+  "url": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
  }
 }
