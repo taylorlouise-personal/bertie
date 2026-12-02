@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "weather": {
-  "condition": "sunny",
-  "summary": "Sunny and mild",
-  "high": 63,
-  "low": 37,
-  "sunrise": "7:09",
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 76,
+  "low": 57,
+  "sunrise": "7:10",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Tuesday starts cool, with lows in the low 40s, then warms to a high near 73 under mixed sun and clouds. Wednesday is warmer still, and stormy weather is expected on Thursday, so Tuesday and Wednesday are the best days to be out.",
-   "url": "https://www.statesman.com/weather/article/austin-weather-dry-warm-december-22556403.php",
-   "label": "Austin American-Statesman"
+   "text": "Today is warm for early December, with showers and a few storms expected Thursday as a front moves through. Most of the stronger storms should stay east of I-35, and Thursday's high is near 78.",
+   "url": "https://www.kxan.com/news/warm-temperatures-rain-and-storms-move-in-thursday/",
+   "label": "KXAN"
   },
   {
-   "text": "Fairmont Austin is lighting its holiday tree tonight, Tuesday, Dec. 1, from 6 to 8:30 pm at 101 Red River. It's free, and it benefits Dell Children's Medical Center.",
-   "url": "https://calendar.austinchronicle.com/austin/EventSearch?eventCategory=12198186",
-   "label": "The Austin Chronicle"
+   "text": "Downtown's Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 pm on Congress Avenue. It's free and family-friendly, and it includes the Downtown Austin Alliance's annual tree lighting.",
+   "url": "https://www.eastsideatx.com/december-and-january-event-calendar-2026/",
+   "label": "EASTside Austin"
   },
   {
-   "text": "Downtown's Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 pm on Congress Avenue. It has live music and a community sing-along, the Capitol tree is lit at 7 pm, and it's free.",
-   "url": "https://www.statesman.com/entertainment/article/austin-holiday-lights-displays-2026-22552439.php",
-   "label": "Austin American-Statesman"
+   "text": "Ballet Austin's The Nutcracker plays at the Long Center this weekend, Friday, Dec. 4 through Sunday, Dec. 6. Tickets start at $21.",
+   "url": "https://austinot.com/top-events-in-austin-december-4-december-6-2026",
+   "label": "Austin on Tap"
   },
   {
-   "text": "For a night of theater, Penfold Theatre Company's \"Every Christmas Story Ever Told (And Then Some!)\" plays on several dates from Dec. 4 to Dec. 27.",
-   "url": "https://austin.beyondthenest.com/content/101-ideas-holiday-family-fun-austin",
-   "label": "Beyond the Nest"
+   "text": "A Christmas Carol is playing at ZACH Theatre through Dec. 27, and showtimes vary. This version tells the Dickens story with lively pop music.",
+   "url": "https://www.eastsideatx.com/december-and-january-event-calendar-2026/",
+   "label": "EASTside Austin"
   }
  ],
  "sections": [
@@ -387,20 +387,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Corporate Clean Energy Deals",
-     "start": "2026-12-01",
-     "end": "2026-12-01",
-     "when": "Tuesday, Dec 1 · 12:30 to 1:30 pm",
-     "place": "Online, from UT's Energy Symposium",
-     "blurb": "A lunchtime UT talk on record-breaking clean-energy deals.",
-     "chips": [
-      "Watch from home",
-      "Free"
-     ],
-     "url": "https://calendar.utexas.edu/event/utes-consecutive-record-breaking-years-for-corporate-clean-energy-deals",
-     "linkLabel": "How to join"
-    },
-    {
      "title": "In the Company of Pandas",
      "start": "2026-12-02",
      "end": "2026-12-02",
@@ -541,10 +527,10 @@
   "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
    "Texas beat Texas A&M 16-6 on Friday night in College Station. That sent the Longhorns to the SEC title game, and they have now won six games in a row.",
-   "Georgia is ranked No. 1 and Texas is No. 3. Georgia beat Texas 22-19 in overtime in the 2024 title game, so the Longhorns would love a little payback.",
-   "Texas is 5-0 against ranked teams this year. Georgia is favored by about 9 and a half points, so the Longhorns would be the underdogs.",
-   "The winner is guaranteed a top-four spot and a first-round playoff bye. This is also the last SEC Championship Game ever, because the playoff grows to 24 teams."
+   "The Longhorn defense was the star against the Aggies. Linebacker Rasheem Biles had nine tackles, and Texas held A&M to just 33 rushing yards.",
+   "Georgia is ranked No. 1 and Texas is No. 3. Georgia won the last title-game meeting 22-19 in overtime in 2024, so the Longhorns would love a little payback. Texas is also 5-0 against ranked teams this year.",
+   "This is the 35th and last SEC Championship Game, since the playoff is growing to 24 teams. Texas can earn a first-round playoff bye with a win."
   ],
-  "url": "https://www.secsports.com/news/2026/11/georgia-texas-set-for-rematch-in-35th-and-final-sec-football-championship-game"
+  "url": "https://www.secsports.com/championships/football-championship"
  }
 }
