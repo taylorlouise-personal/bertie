@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 76,
-  "low": 59,
-  "sunrise": "7:11",
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 83,
+  "low": 56,
+  "sunrise": "7:12",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin stays warm through Friday, and AccuWeather says we could come close to record highs. Showers and thunderstorms are expected from Friday evening into Sunday morning, so plan cozy indoor time this weekend.",
-   "url": "https://www.accuweather.com/en/us/austin/78701/weather-forecast/351193",
-   "label": "AccuWeather"
+   "text": "Saturday should stay mostly dry until late in the day, so there is time for outdoor plans. Showers pick up overnight. The next cold front arrives early Sunday and cools things down by Monday.",
+   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
+   "label": "KXAN"
   },
   {
-   "text": "Downtown's Holiday Sing-Along & Stroll is Saturday, Dec. 5, on Congress Avenue. It's free, and it's a lovely holiday event for the whole family.",
-   "url": "https://onestowatch.com/live/best-austin-concerts-this-weekend/",
-   "label": "Ones to Watch"
+   "text": "The free Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 p.m. on Congress Avenue. The sing-along starts at 6 p.m., and you can see the Capitol tree lit up.",
+   "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
+   "label": "CBS Austin"
   },
   {
-   "text": "Ballet Austin's 64th Nutcracker opens Friday, Dec. 4, at the Long Center and runs through Dec. 23. Tickets start at $21, and opening weekend adds free photos and a meet-and-greet with Clara.",
-   "url": "https://austinot.com/top-events-in-austin-december-4-december-6-2026",
-   "label": "Austin on Tap"
+   "text": "Ballet Austin's The Nutcracker is at the Long Center's Dell Hall. Showtimes are Saturday, Dec. 5, at 2 and 6 p.m., and Sunday, Dec. 6, at 4 p.m.",
+   "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
+   "label": "CBS Austin"
   },
   {
-   "text": "Broadway in Austin's Buena Vista Social Club is playing at Bass Concert Hall through Dec. 6. The musical tells the story of the famous Havana club Tropicana, with music from the Grammy-winning album.",
-   "url": "https://austin.culturemap.com/news/entertainment/weekend-events-12-3-2026/",
-   "label": "CultureMap Austin"
+   "text": "Texas Performing Arts presents Broadway in Austin's Buena Vista Social Club on Saturday, Dec. 5. It would make a fine night of theater for the weekend.",
+   "url": "https://do512.com/events/2026/12/5",
+   "label": "Do512"
   }
  ],
  "sections": [
@@ -461,21 +461,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Age Well: Happiness, Health & the Arts",
-     "start": "2026-12-03",
-     "end": "2026-12-03",
-     "when": "Thursday, Dec 3 · 1 pm Central (about an hour)",
-     "place": "Online, from Road Scholar",
-     "blurb": "A free live lecture and Q&A on how enjoying the arts is good for our health, a fitting topic for a theater and museum lover.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.roadscholar.org/collections/online-lectures/free/",
-     "linkLabel": "Sign up"
-    },
-    {
      "title": "Picasso, Miró, Dalí: Artists' Books",
      "start": "2026-12-09",
      "end": "2026-12-09",
@@ -606,7 +591,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Longhorns get ready for Georgia in the final SEC Championship Game on Saturday",
+  "headline": "No. 3 Texas faces No. 1 Georgia in the final SEC Championship Game on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 16,
@@ -616,11 +601,11 @@
   },
   "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
-   "Texas beat Texas A&M 16-6 on Black Friday. That win earned the Longhorns a spot in the SEC title game, and they are 10-2 this season.",
-   "Georgia is ranked No. 1 and Texas is No. 3. The Bulldogs are favored by about a touchdown or a bit more, so Texas is the underdog.",
-   "Georgia won the last title-game meeting 22-19 in overtime in 2024, so the Longhorns would love a little payback. Texas is also 5-0 against ranked teams this year.",
-   "The Longhorn defense is a strength. It leads the SEC in stopping the run, so Georgia's ground game will face a tough test.",
-   "This is the 35th and final SEC Championship Game. It's also the first time Texas has played in a dome since 2024."
+   "Texas is 10-2 and beat Texas A&M 16-6 to earn the trip to Atlanta. The Longhorn defense held the Aggies to just 33 rushing yards.",
+   "The betting line for the game opened at almost 10 points. Most experts think Georgia is the favorite, so Texas is the underdog.",
+   "Georgia has won all three meetings since Texas joined the SEC, so the Longhorns would love a little payback.",
+   "Texas's defense has made a real difference all season. The Longhorns have 35 sacks.",
+   "It is the 35th and final SEC Championship Game, and it has been played in Atlanta every year since 1994."
   ],
   "url": "https://www.burntorangenation.com/texas-longhorns-football/108094/texas-longhorns-georgia-bulldogs-sec-championship-game"
  }
