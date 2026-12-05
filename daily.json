@@ -1,27 +1,27 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 83,
-  "low": 56,
-  "sunrise": "7:12",
+  "condition": "rain",
+  "summary": "Rainy",
+  "high": 80,
+  "low": 69,
+  "sunrise": "7:13",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Saturday should stay mostly dry until late in the day, so there is time for outdoor plans. Showers pick up overnight. The next cold front arrives early Sunday and cools things down by Monday.",
-   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
+   "text": "Saturday should be a mild, partly sunny day, with temperatures in the 80s. A cold front arrives late Saturday night into Sunday morning, with a line of showers ahead of it. Sunday cools to the 70s, and Monday drops to the 50s.",
+   "url": "https://www.kxan.com/weather/forecast/showers-arriving-this-weekend-with-cooler-weather/",
    "label": "KXAN"
   },
   {
-   "text": "The free Holiday Sing-Along & Stroll is Saturday, Dec. 5, from 5 to 8 p.m. on Congress Avenue. The sing-along starts at 6 p.m., and you can see the Capitol tree lit up.",
+   "text": "The free Holiday Sing-Along & Stroll is today, Saturday, Dec. 5, from 5 to 8 p.m. on Congress Avenue. The sing-along starts at 6 p.m., and you can see the Capitol tree lit up.",
    "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
    "label": "CBS Austin"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is at the Long Center's Dell Hall. Showtimes are Saturday, Dec. 5, at 2 and 6 p.m., and Sunday, Dec. 6, at 4 p.m.",
+   "text": "Ballet Austin's The Nutcracker is at the Long Center's Dell Hall. Showtimes are Saturday, Dec. 5, at 2 and 7:30 p.m., and Sunday, Dec. 6, at 2 p.m.",
    "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
    "label": "CBS Austin"
   },
@@ -334,21 +334,6 @@
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
     {
-     "title": "Musical Memories: The Butler School of Music Opera",
-     "start": "2026-12-04",
-     "end": "2026-12-04",
-     "when": "Friday, Dec 4 · noon to 1 pm",
-     "place": "5th Floor Atrium, Norman Hackerman Building",
-     "blurb": "A free midday arts break with opera music from UT's Butler School of Music.",
-     "chips": [
-      "Free",
-      "Indoors",
-      "Concert"
-     ],
-     "url": "https://music.utexas.edu/events/2026-27-season-highlights",
-     "linkLabel": "Details"
-    },
-    {
      "title": "Butler Holiday Concert",
      "start": "2026-12-05",
      "end": "2026-12-05",
@@ -591,7 +576,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 3 Texas faces No. 1 Georgia in the final SEC Championship Game on Saturday",
+  "headline": "No. 3 Texas faces No. 1 Georgia today in the final SEC Championship Game",
   "last": {
    "us": "Texas",
    "usScore": 16,
@@ -599,14 +584,14 @@
    "themScore": 6,
    "date": "Friday, Nov 27"
   },
-  "next": "Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
+  "next": "Today, Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
   "lines": [
-   "Texas is 10-2 and beat Texas A&M 16-6 to earn the trip to Atlanta. The Longhorn defense held the Aggies to just 33 rushing yards.",
-   "The betting line for the game opened at almost 10 points. Most experts think Georgia is the favorite, so Texas is the underdog.",
-   "Georgia has won all three meetings since Texas joined the SEC, so the Longhorns would love a little payback.",
-   "Texas's defense has made a real difference all season. The Longhorns have 35 sacks.",
-   "It is the 35th and final SEC Championship Game, and it has been played in Atlanta every year since 1994."
+   "Texas is 10-2 and comes into today's game on a six-game winning streak. Georgia is 11-1 and is looking for its third straight conference title.",
+   "Georgia is the favorite, by about a touchdown or a little more. That makes Texas the underdog, and the Longhorns would love an upset.",
+   "Georgia has beaten Texas all three times since 2024, so the Longhorns are hoping for a little payback.",
+   "Texas has one of the best defenses in the country. It gives up only about 15.6 points a game, which ranks 10th.",
+   "This is the 35th and final SEC Championship Game, so it's a special piece of football history."
   ],
-  "url": "https://www.burntorangenation.com/texas-longhorns-football/108094/texas-longhorns-georgia-bulldogs-sec-championship-game"
+  "url": "https://sports.yahoo.com/college-football/articles/watch-texas-georgia-sec-title-110531350.html"
  }
 }
