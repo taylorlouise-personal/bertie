@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 80,
-  "low": 69,
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 75,
+  "low": 52,
   "sunrise": "7:13",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Saturday should be a mild, partly sunny day, with temperatures in the 80s. A cold front arrives late Saturday night into Sunday morning, with a line of showers ahead of it. Sunday cools to the 70s, and Monday drops to the 50s.",
-   "url": "https://www.kxan.com/weather/forecast/showers-arriving-this-weekend-with-cooler-weather/",
+   "text": "A cold front came through early this morning, and some showers may linger into the morning. Expect breezy north winds until about noon, then afternoon sunshine with a high near 72. Monday turns much cooler, with highs in the 50s.",
+   "url": "https://www.kxan.com/weather/forecast/warm-humid-with-showers-ahead-of-tonights-storms/",
    "label": "KXAN"
   },
   {
-   "text": "The free Holiday Sing-Along & Stroll is today, Saturday, Dec. 5, from 5 to 8 p.m. on Congress Avenue. The sing-along starts at 6 p.m., and you can see the Capitol tree lit up.",
-   "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
-   "label": "CBS Austin"
+   "text": "Ballet Austin's The Nutcracker has its last opening-weekend show today, Sunday, Dec. 6, at 2 p.m. in Dell Hall at the Long Center. Tickets are $25 to $150.",
+   "url": "https://onestowatch.com/live/best-austin-concerts-this-weekend/",
+   "label": "Ones to Watch"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is at the Long Center's Dell Hall. Showtimes are Saturday, Dec. 5, at 2 and 7:30 p.m., and Sunday, Dec. 6, at 2 p.m.",
-   "url": "https://cbsaustin.com/news/local/weekend-check-december-4-6-holiday-lights-lego-builds-and-more-around-central-texas",
-   "label": "CBS Austin"
+   "text": "Today is Free First Sunday at the Bullock Texas State History Museum, open from 10 a.m. to 5 p.m. A free Austin Philharmonic concert is also listed there from noon to 1 p.m.",
+   "url": "https://trypulse.city/austin",
+   "label": "Pulse"
   },
   {
-   "text": "Texas Performing Arts presents Broadway in Austin's Buena Vista Social Club on Saturday, Dec. 5. It would make a fine night of theater for the weekend.",
-   "url": "https://do512.com/events/2026/12/5",
-   "label": "Do512"
+   "text": "Today is the final day of Buena Vista Social Club, the Broadway in Austin show. It's a good one to know about for the theater lovers in the family.",
+   "url": "https://www.exploreatx.us/p/things-to-do-in-austin-this-weekend",
+   "label": "Explore ATX"
   }
  ],
  "sections": [
@@ -159,20 +159,6 @@
      ],
      "url": "https://balletaustin.org/performances/the-nutcracker/",
      "linkLabel": "Tickets & times"
-    },
-    {
-     "title": "The Met Opera in HD: Samson et Dalila",
-     "start": "2026-12-05",
-     "end": "2026-12-05",
-     "when": "Saturday, Dec 5 · 11 am Central (about 4 hours)",
-     "place": "Shown live at movie theaters",
-     "blurb": "Saint-Saëns's lush opera, broadcast live from New York to a cinema near you, with an encore showing Dec 9 at AMC.",
-     "chips": [
-      "Seated",
-      "Comfy cinema seats"
-     ],
-     "url": "https://www.metopera.org/season/in-cinemas/2026-27-season/samson-et-dalila/",
-     "linkLabel": "Find a theater"
     },
     {
      "title": "White Christmas, with snow effects",
@@ -333,36 +319,6 @@
    "icon": "tower",
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
-    {
-     "title": "Butler Holiday Concert",
-     "start": "2026-12-05",
-     "end": "2026-12-05",
-     "when": "Saturday, Dec 5 · 7:30 pm (doors 6:30)",
-     "place": "Bates Recital Hall, Butler School of Music",
-     "blurb": "Carols and winter favorites from UT's orchestra, choirs and jazz combos. The Sunday show is sold out, so book the Saturday one.",
-     "chips": [
-      "Concert",
-      "Seated",
-      "Senior ticket $22"
-     ],
-     "url": "https://butlerschoolofmusic.thundertix.com/events/267298",
-     "linkLabel": "Tickets"
-    },
-    {
-     "title": "Film Screening: The Grim Game, starring Houdini",
-     "start": "2026-12-05",
-     "end": "2026-12-05",
-     "when": "Saturday, Dec 5 · 11 am to 1 pm",
-     "place": "Harry Ransom Center, 300 W 21st St",
-     "blurb": "A rare showing of Houdini's 1919 silent film, with an introduction by the Ransom Center's theatre curator. Free, but you need to register first.",
-     "chips": [
-      "Free",
-      "Indoors",
-      "Register ahead"
-     ],
-     "url": "https://www.eventbrite.com/e/film-screening-the-grim-game-tickets-1990521737099",
-     "linkLabel": "Reserve a seat"
-    },
     {
      "title": "Conspirare Christmas",
      "start": "2026-12-05",
@@ -576,22 +532,21 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 3 Texas faces No. 1 Georgia today in the final SEC Championship Game",
+  "headline": "Georgia wins the final SEC Championship Game over Texas, 34-17",
   "last": {
    "us": "Texas",
-   "usScore": 16,
-   "them": "Texas A&M",
-   "themScore": 6,
-   "date": "Friday, Nov 27"
+   "usScore": 17,
+   "them": "Georgia",
+   "themScore": 34,
+   "date": "Saturday, Dec 5"
   },
-  "next": "Today, Saturday, Dec 5 at 3:00 pm Central, vs. Georgia in the SEC Championship Game at Mercedes-Benz Stadium in Atlanta, on ABC",
+  "next": "Not set yet. The College Football Playoff bracket is revealed today, Sunday, Dec 6, at 11 a.m. Central on ESPN, and it will show who Texas plays next.",
   "lines": [
-   "Texas is 10-2 and comes into today's game on a six-game winning streak. Georgia is 11-1 and is looking for its third straight conference title.",
-   "Georgia is the favorite, by about a touchdown or a little more. That makes Texas the underdog, and the Longhorns would love an upset.",
-   "Georgia has beaten Texas all three times since 2024, so the Longhorns are hoping for a little payback.",
-   "Texas has one of the best defenses in the country. It gives up only about 15.6 points a game, which ranks 10th.",
-   "This is the 35th and final SEC Championship Game, so it's a special piece of football history."
+   "Texas lost to top-ranked Georgia 34-17 in Atlanta, and the Longhorns finish the regular season at 10-3.",
+   "Texas fell behind by 21 points, but the team kept fighting and made a comeback try in the second half.",
+   "Arch Manning was involved in two touchdowns, and he had a great running touchdown late in the first half.",
+   "Texas is still expected to make the 12-team playoff. Today's bracket will show where the Longhorns land and whether they host a game."
   ],
-  "url": "https://sports.yahoo.com/college-football/articles/watch-texas-georgia-sec-title-110531350.html"
+  "url": "https://www.statesman.com/sports/longhorns/football/article/texas-georgia-game-score-22555897.php"
  }
 }
