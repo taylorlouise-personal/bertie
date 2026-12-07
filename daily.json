@@ -1,33 +1,33 @@
 {
- "updated": "2026-12-06",
+ "updated": "2026-12-07",
  "weather": {
   "condition": "cloudy",
   "summary": "Cloudy",
-  "high": 75,
-  "low": 52,
-  "sunrise": "7:13",
+  "high": 58,
+  "low": 46,
+  "sunrise": "7:14",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "A cold front came through early this morning, and some showers may linger into the morning. Expect breezy north winds until about noon, then afternoon sunshine with a high near 72. Monday turns much cooler, with highs in the 50s.",
-   "url": "https://www.kxan.com/weather/forecast/warm-humid-with-showers-ahead-of-tonights-storms/",
+   "text": "It's a chilly, sunny Monday in Austin, with highs only in the 50s. By Tuesday morning there may be frost, and a light freeze is possible out in the Hill Country, so a warm sweater is a good idea.",
+   "url": "https://www.kxan.com/weather/forecast/gusty-winds-behind-the-cold-front-chilly-air-arrives/",
    "label": "KXAN"
   },
   {
-   "text": "Ballet Austin's The Nutcracker has its last opening-weekend show today, Sunday, Dec. 6, at 2 p.m. in Dell Hall at the Long Center. Tickets are $25 to $150.",
-   "url": "https://onestowatch.com/live/best-austin-concerts-this-weekend/",
-   "label": "Ones to Watch"
+   "text": "Longhorn Lights at UT Austin is free on Monday and Tuesday this week. The Blue Genie Art Bazaar is also open daily from 10 a.m. to 8 p.m. through Dec. 24.",
+   "url": "https://austinot.com/austin-picks-december-7-to-december-10-2026",
+   "label": "Austin on Tap"
   },
   {
-   "text": "Today is Free First Sunday at the Bullock Texas State History Museum, open from 10 a.m. to 5 p.m. A free Austin Philharmonic concert is also listed there from noon to 1 p.m.",
-   "url": "https://trypulse.city/austin",
-   "label": "Pulse"
+   "text": "Ballet Austin's 64th annual The Nutcracker is at the Long Center for the Performing Arts and runs through Dec. 23. It's a lovely holiday tradition to know about.",
+   "url": "https://austinot.com/top-events-in-austin-december-4-december-6-2026",
+   "label": "Austin on Tap"
   },
   {
-   "text": "Today is the final day of Buena Vista Social Club, the Broadway in Austin show. It's a good one to know about for the theater lovers in the family.",
-   "url": "https://www.exploreatx.us/p/things-to-do-in-austin-this-weekend",
+   "text": "ZACH Theatre has a free plaza market on Saturdays through Dec. 19. Austin's holiday light displays are open too.",
+   "url": "https://www.exploreatx.us/p/christmas-lights-holiday-things-to-do-austin-2026",
    "label": "Explore ATX"
   }
  ],
@@ -51,21 +51,6 @@
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
      "linkLabel": "More information"
-    },
-    {
-     "title": "The Muppet Christmas Carol, with snow",
-     "start": "2026-12-06",
-     "end": "2026-12-06",
-     "when": "Sunday, Dec 6 · 12:30 and 3 pm",
-     "place": "Texas Spirit Theater, Bullock Texas State History Museum, 1800 N Congress",
-     "blurb": "Jim Henson's Muppets tell Scrooge's story from a comfy theater seat, with snow-flurry effects. It's also the Bullock's free-admission first Sunday for the galleries.",
-     "chips": [
-      "Seated",
-      "Indoors",
-      "Family favorite"
-     ],
-     "url": "https://tickets.thestoryoftexas.com/mainstore?vid=0",
-     "linkLabel": "Tickets & times"
     },
     {
      "title": "The Holiday Market at ZACH",
@@ -108,6 +93,21 @@
       "Garden"
      ],
      "url": "https://www.austintexas.gov/watershed-protection/events/free-day-zilker-botanical-garden-0",
+     "linkLabel": "More information"
+    },
+    {
+     "title": "The Light Park: drive-through Christmas lights",
+     "start": "2026-11-06",
+     "end": "2027-01-03",
+     "when": "Through Jan 3 · Sun–Thu 5:30 to 10 pm, Fri–Sat 5:30 to 11 pm",
+     "place": "Dell Diamond parking lot, 3400 E Palm Valley Blvd, Round Rock",
+     "blurb": "Stay cozy in the car while a mile-long route of lights glows along to music on your radio, with no walking at all.",
+     "chips": [
+      "Stay in the car",
+      "Evening",
+      "Priced per car"
+     ],
+     "url": "https://austinot.com/drive-through-christmas-lights-austin",
      "linkLabel": "More information"
     }
    ]
@@ -365,6 +365,36 @@
      "linkLabel": "Reserve a seat"
     },
     {
+     "title": "Ballet Afrique presents Duke Ellington's The Nutcracker Suite",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "when": "Thursday, Dec 17 · check the Texas Performing Arts page for the start time",
+     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
+     "blurb": "Ballet Afrique dances to Duke Ellington's own take on the Nutcracker music, a fresh holiday treat for ballet lovers.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Tickets"
+     ],
+     "url": "https://texasperformingarts.org/events/events/",
+     "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "Glenn Miller Orchestra: In the Christmas Mood",
+     "start": "2026-12-20",
+     "end": "2026-12-20",
+     "when": "Sunday, Dec 20 · 3 pm",
+     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
+     "blurb": "Over 18 musicians and singers play big-band holiday favorites like White Christmas and Jingle Bells, an easy Sunday afternoon outing.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets from $97"
+     ],
+     "url": "https://calendar.utexas.edu/event/glenn-miller-orchestra-in-the-christmas-mood",
+     "linkLabel": "Tickets & times"
+    },
+    {
      "title": "The Muppet Christmas Carol in Concert",
      "start": "2026-12-22",
      "end": "2026-12-22",
@@ -460,6 +490,36 @@
      "linkLabel": "Reserve a seat"
     },
     {
+     "title": "Live Christmas in Paris: Champs-Élysées and Arc de Triomphe",
+     "start": "2026-12-08",
+     "end": "2026-12-08",
+     "when": "Tuesday, Dec 8 · the booking page shows the start time in your own time zone",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "A licensed guide in Paris takes you along the festive avenue, with live questions welcome. Free; the Zoom link comes by email.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
+    },
+    {
+     "title": "Live Christmas in Rome: Piazza San Pietro",
+     "start": "2026-12-14",
+     "end": "2026-12-14",
+     "when": "Monday, Dec 14 · the booking page shows the start time in your own time zone",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "See the big Christmas tree and Nativity scene at St. Peter's Square with an archaeologist guide, from your favorite chair. Free, with captions available.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
+    },
+    {
      "title": "Texas Exes Lunchtime Lectures",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -532,7 +592,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Georgia wins the final SEC Championship Game over Texas, 34-17",
+  "headline": "Texas is the No. 5 seed and will host Boise State in the playoff's first round",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -540,13 +600,13 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Not set yet. The College Football Playoff bracket is revealed today, Sunday, Dec 6, at 11 a.m. Central on ESPN, and it will show who Texas plays next.",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home in Austin, on TNT (also streaming on HBO Max)",
   "lines": [
-   "Texas lost to top-ranked Georgia 34-17 in Atlanta, and the Longhorns finish the regular season at 10-3.",
-   "Texas fell behind by 21 points, but the team kept fighting and made a comeback try in the second half.",
-   "Arch Manning was involved in two touchdowns, and he had a great running touchdown late in the first half.",
-   "Texas is still expected to make the 12-team playoff. Today's bracket will show where the Longhorns land and whether they host a game."
+   "Texas finished the regular season 10-3 and made the 12-team College Football Playoff, even after losing to Georgia 34-17 in the SEC Championship Game.",
+   "The Longhorns are the No. 5 seed, so they get a home game at Darrell K Royal-Texas Memorial Stadium. This is the first time Texas and Boise State have ever played each other.",
+   "Boise State is 11-2 and won the Pac-12 title, and Texas opened as a big favorite, about 21 points.",
+   "If Texas wins, it plays No. 4 Wake Forest in the quarterfinals. Texas had won six games in a row before the SEC title game."
   ],
-  "url": "https://www.statesman.com/sports/longhorns/football/article/texas-georgia-game-score-22555897.php"
+  "url": "https://www.si.com/college/texas/football/kickoff-time-tv-details-released-for-texas-vs-boise-state-cfp-first-round"
  }
 }
