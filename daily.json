@@ -1,19 +1,24 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 58,
-  "low": 46,
-  "sunrise": "7:14",
+  "condition": "rain",
+  "summary": "Rainy",
+  "high": 56,
+  "low": 38,
+  "sunrise": "7:15",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "It's a chilly, sunny Monday in Austin, with highs only in the 50s. By Tuesday morning there may be frost, and a light freeze is possible out in the Hill Country, so a warm sweater is a good idea.",
-   "url": "https://www.kxan.com/weather/forecast/gusty-winds-behind-the-cold-front-chilly-air-arrives/",
-   "label": "KXAN"
+   "text": "This Tuesday should be cool, with a high around 60 and some clouds drifting in during the afternoon. The Statesman says a weak system could bring a slight chance of rain late tonight into Wednesday morning, so a sweater and a light jacket are a good idea.",
+   "url": "https://www.statesman.com/weather/article/austin-weather-first-freeze-temperatures-22568429.php",
+   "label": "Austin American-Statesman"
+  },
+  {
+   "text": "The Blanton Museum of Art is free every Tuesday, so today is a good day to visit. It has more than 21,000 works of art, including Ellsworth Kelly's stone chapel.",
+   "url": "https://austinot.com/indoor-holiday-activities-austin",
+   "label": "Austin on Tap"
   },
   {
    "text": "Longhorn Lights at UT Austin is free on Monday and Tuesday this week. The Blue Genie Art Bazaar is also open daily from 10 a.m. to 8 p.m. through Dec. 24.",
@@ -21,13 +26,8 @@
    "label": "Austin on Tap"
   },
   {
-   "text": "Ballet Austin's 64th annual The Nutcracker is at the Long Center for the Performing Arts and runs through Dec. 23. It's a lovely holiday tradition to know about.",
-   "url": "https://austinot.com/top-events-in-austin-december-4-december-6-2026",
-   "label": "Austin on Tap"
-  },
-  {
-   "text": "ZACH Theatre has a free plaza market on Saturdays through Dec. 19. Austin's holiday light displays are open too.",
-   "url": "https://www.exploreatx.us/p/christmas-lights-holiday-things-to-do-austin-2026",
+   "text": "Ballet Austin's 64th annual The Nutcracker is at the Long Center for the Performing Arts and runs through Dec. 23. ZACH Theatre also has a free plaza market on Saturdays through Dec. 19.",
+   "url": "https://www.exploreatx.us/p/things-to-do-in-austin-this-weekend",
    "label": "Explore ATX"
   }
  ],
@@ -320,36 +320,6 @@
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
     {
-     "title": "Conspirare Christmas",
-     "start": "2026-12-05",
-     "end": "2026-12-07",
-     "when": "Sat Dec 5 · 8 pm; Sun Dec 6 · 4 pm; Mon Dec 7 · 7:30 pm",
-     "place": "Hogg Memorial Auditorium, 2300 Whitis Ave, UT campus",
-     "blurb": "Austin's Grammy-winning choir in Craig Hella Johnson's much-loved program of carols and hope; the Sunday afternoon show is the easiest outing.",
-     "chips": [
-      "Concert",
-      "Seated",
-      "Indoors"
-     ],
-     "url": "https://conspirare.org/events/conspirare-christmas-2026/",
-     "linkLabel": "Tickets & times"
-    },
-    {
-     "title": "Early Music Ensemble",
-     "start": "2026-12-07",
-     "end": "2026-12-07",
-     "when": "Monday, Dec 7 · 7:30 pm",
-     "place": "Recital Studio, Music Building, UT campus",
-     "blurb": "A quiet evening of early music from UT's Butler School of Music students, free to attend.",
-     "chips": [
-      "Free",
-      "Concert",
-      "Indoors"
-     ],
-     "url": "https://calendar.utexas.edu/music_recital",
-     "linkLabel": "Details"
-    },
-    {
      "title": "Holiday in Blue with the U.S. Air Force Band of the West",
      "start": "2026-12-11",
      "end": "2026-12-11",
@@ -592,7 +562,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Texas is the No. 5 seed and will host Boise State in the playoff's first round",
+  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -600,13 +570,13 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home in Austin, on TNT (also streaming on HBO Max)",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/TBS",
   "lines": [
-   "Texas finished the regular season 10-3 and made the 12-team College Football Playoff, even after losing to Georgia 34-17 in the SEC Championship Game.",
-   "The Longhorns are the No. 5 seed, so they get a home game at Darrell K Royal-Texas Memorial Stadium. This is the first time Texas and Boise State have ever played each other.",
-   "Boise State is 11-2 and won the Pac-12 title, and Texas opened as a big favorite, about 21 points.",
-   "If Texas wins, it plays No. 4 Wake Forest in the quarterfinals. Texas had won six games in a row before the SEC title game."
+   "Texas finished the regular season 10-3 and earned the No. 5 seed in the 12-team College Football Playoff, even after losing to Georgia in the SEC Championship Game.",
+   "The Longhorns get a home game at Darrell K Royal-Texas Memorial Stadium. This will be the first time Texas and Boise State have ever played each other.",
+   "Boise State is 11-2 and just won the Pac-12 title. Texas opened as about a three-touchdown favorite.",
+   "If Texas wins, it will play Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1. Coach Sarkisian said he was excited to host another home playoff game."
   ],
-  "url": "https://www.si.com/college/texas/football/kickoff-time-tv-details-released-for-texas-vs-boise-state-cfp-first-round"
+  "url": "https://www.kxan.com/sports-general/horns-report/texas-will-host-boise-state-in-first-round-of-college-football-playoff-game/"
  }
 }
