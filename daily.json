@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 56,
-  "low": 38,
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 67,
+  "low": 45,
   "sunrise": "7:15",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "This Tuesday should be cool, with a high around 60 and some clouds drifting in during the afternoon. The Statesman says a weak system could bring a slight chance of rain late tonight into Wednesday morning, so a sweater and a light jacket are a good idea.",
-   "url": "https://www.statesman.com/weather/article/austin-weather-first-freeze-temperatures-22568429.php",
+   "text": "The cool weather continues through Friday, with afternoon highs mostly in the 50s and 60s and morning lows in the 30s and 40s. The Statesman says Friday morning looks chilly again, so keep a sweater handy.",
+   "url": "https://www.statesman.com/weather/article/austin-forecast-turns-colder-patchy-frost-22567225.php",
    "label": "Austin American-Statesman"
   },
   {
-   "text": "The Blanton Museum of Art is free every Tuesday, so today is a good day to visit. It has more than 21,000 works of art, including Ellsworth Kelly's stone chapel.",
-   "url": "https://austinot.com/indoor-holiday-activities-austin",
-   "label": "Austin on Tap"
+   "text": "The 62nd annual Trail of Lights at Zilker Park opens to the public tomorrow, Thursday, Dec. 10, and runs through Dec. 23. Opening night is one of seven free nights, and it's open from 7 to 10 p.m.",
+   "url": "https://www.kxan.com/news/local/austin/2026-trail-of-lights-guide-what-to-know-before-you-head-to-the-event/",
+   "label": "KXAN"
   },
   {
-   "text": "Longhorn Lights at UT Austin is free on Monday and Tuesday this week. The Blue Genie Art Bazaar is also open daily from 10 a.m. to 8 p.m. through Dec. 24.",
-   "url": "https://austinot.com/austin-picks-december-7-to-december-10-2026",
-   "label": "Austin on Tap"
+   "text": "Ballet Austin's The Nutcracker is playing at the Long Center now through Dec. 23, a lovely holiday tradition to have on the calendar.",
+   "url": "https://theaustinnewsletter.com/guides/christmas-events-in-austin",
+   "label": "The Austin Newsletter"
   },
   {
-   "text": "Ballet Austin's 64th annual The Nutcracker is at the Long Center for the Performing Arts and runs through Dec. 23. ZACH Theatre also has a free plaza market on Saturdays through Dec. 19.",
-   "url": "https://www.exploreatx.us/p/things-to-do-in-austin-this-weekend",
-   "label": "Explore ATX"
+   "text": "The Blue Genie Art Bazaar, full of work by local and independent artists, is open daily through Dec. 24. The Armadillo Christmas Bazaar follows from Dec. 12 to 21.",
+   "url": "https://ziplostpines.com/austin-christmas-guide/",
+   "label": "Zip Lost Pines"
   }
  ],
  "sections": [
@@ -460,21 +460,6 @@
      "linkLabel": "Reserve a seat"
     },
     {
-     "title": "Live Christmas in Paris: Champs-Élysées and Arc de Triomphe",
-     "start": "2026-12-08",
-     "end": "2026-12-08",
-     "when": "Tuesday, Dec 8 · the booking page shows the start time in your own time zone",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "A licensed guide in Paris takes you along the festive avenue, with live questions welcome. Free; the Zoom link comes by email.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
-    {
      "title": "Live Christmas in Rome: Piazza San Pietro",
      "start": "2026-12-14",
      "end": "2026-12-14",
@@ -570,13 +555,13 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/TBS",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also streaming on HBO Max)",
   "lines": [
    "Texas finished the regular season 10-3 and earned the No. 5 seed in the 12-team College Football Playoff, even after losing to Georgia in the SEC Championship Game.",
-   "The Longhorns get a home game at Darrell K Royal-Texas Memorial Stadium. This will be the first time Texas and Boise State have ever played each other.",
-   "Boise State is 11-2 and just won the Pac-12 title. Texas opened as about a three-touchdown favorite.",
-   "If Texas wins, it will play Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1. Coach Sarkisian said he was excited to host another home playoff game."
+   "The Longhorns get a home game at Darrell K Royal-Texas Memorial Stadium, and this will be the first time Texas and Boise State have ever played each other.",
+   "This is Texas's third College Football Playoff trip in four years, and coach Sarkisian has now led the team to four 10-win seasons in a row.",
+   "If Texas wins, it will play fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena on Jan. 1."
   ],
-  "url": "https://www.kxan.com/sports-general/horns-report/texas-will-host-boise-state-in-first-round-of-college-football-playoff-game/"
+  "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
 }
