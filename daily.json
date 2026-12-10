@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 67,
-  "low": 45,
-  "sunrise": "7:15",
+  "condition": "sunny",
+  "summary": "Sunny and mild",
+  "high": 68,
+  "low": 42,
+  "sunrise": "7:16",
   "sunset": "17:30",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "The cool weather continues through Friday, with afternoon highs mostly in the 50s and 60s and morning lows in the 30s and 40s. The Statesman says Friday morning looks chilly again, so keep a sweater handy.",
-   "url": "https://www.statesman.com/weather/article/austin-forecast-turns-colder-patchy-frost-22567225.php",
-   "label": "Austin American-Statesman"
+   "text": "Today is sunny and mild, with a high near 69 after a chilly morning in the 40s. It's a lovely afternoon to enjoy a sunny window, and you'll want a sweater again this evening.",
+   "url": "https://www.foxweather.com/local-weather/texas/austin",
+   "label": "Fox Weather"
   },
   {
-   "text": "The 62nd annual Trail of Lights at Zilker Park opens to the public tomorrow, Thursday, Dec. 10, and runs through Dec. 23. Opening night is one of seven free nights, and it's open from 7 to 10 p.m.",
-   "url": "https://www.kxan.com/news/local/austin/2026-trail-of-lights-guide-what-to-know-before-you-head-to-the-event/",
+   "text": "The 62nd Austin Trail of Lights at Zilker Park opens to the public tonight and runs through Dec. 23, from 7 to 10 p.m. nightly. Seven of the 14 nights are free, and this year's new touches include a sand sculpture of Santa that takes shape through opening night.",
+   "url": "https://austinfoodmagazine.com/2026-austin-trail-of-lights-new-attractions/",
+   "label": "Austin Food Magazine"
+  },
+  {
+   "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall now through Dec. 23, with 16 performances. It's a lovely holiday tradition to have on the calendar.",
+   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
    "label": "KXAN"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is playing at the Long Center now through Dec. 23, a lovely holiday tradition to have on the calendar.",
-   "url": "https://theaustinnewsletter.com/guides/christmas-events-in-austin",
-   "label": "The Austin Newsletter"
-  },
-  {
-   "text": "The Blue Genie Art Bazaar, full of work by local and independent artists, is open daily through Dec. 24. The Armadillo Christmas Bazaar follows from Dec. 12 to 21.",
-   "url": "https://ziplostpines.com/austin-christmas-guide/",
-   "label": "Zip Lost Pines"
+   "text": "The 26th annual Blue Genie Art Bazaar, full of work by local artists, is open through Dec. 24. It's a cheerful spot for holiday gift ideas.",
+   "url": "https://do512.com/holidayevents",
+   "label": "Do512"
   }
  ],
  "sections": [
@@ -335,6 +335,21 @@
      "linkLabel": "Reserve a seat"
     },
     {
+     "title": "A Charlie Brown Christmas with the Austin Chamber Music Center",
+     "start": "2026-12-13",
+     "end": "2026-12-13",
+     "when": "Sunday, Dec 13 · 4 pm",
+     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
+     "blurb": "Live jazz plays the much-loved Charlie Brown Christmas tunes, and you can come early to meet Snoopy and enjoy a snack.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets"
+     ],
+     "url": "https://texasperformingarts.org/event/acmc-charlie-brown-christmas/",
+     "linkLabel": "Tickets & times"
+    },
+    {
      "title": "Ballet Afrique presents Duke Ellington's The Nutcracker Suite",
      "start": "2026-12-17",
      "end": "2026-12-17",
@@ -380,6 +395,21 @@
      "linkLabel": "Tickets"
     },
     {
+     "title": "Borderlands / La Frontera at 40: the Gloria Anzaldúa exhibit",
+     "start": "2026-12-01",
+     "end": "2027-05-31",
+     "when": "On view Dec 1 to May 31 · during regular Reading Room hours",
+     "place": "Benson Latin American Collection, Sid Richardson Hall, 2300 Red River St, UT campus",
+     "blurb": "A small free exhibit of the writer's handwritten drafts and colorful lecture slides, a quiet treat for book lovers.",
+     "chips": [
+      "Free",
+      "Indoors",
+      "No registration"
+     ],
+     "url": "https://calendar.utexas.edu/calendar",
+     "linkLabel": "More information"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -402,18 +432,19 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Picasso, Miró, Dalí: Artists' Books",
-     "start": "2026-12-09",
-     "end": "2026-12-09",
-     "when": "Wednesday, Dec 9 · 5:30 to 6:30 pm",
-     "place": "Online, from the Museum of Fine Arts, Boston",
-     "blurb": "Curator Edward Saywell on the illustrated books these artists made. The Zoom link comes by email.",
+     "title": "Art Chat with the National Museum of Women in the Arts",
+     "start": "2026-12-11",
+     "end": "2026-12-11",
+     "when": "Friday, Dec 11 · 4 pm Central (5 pm Eastern)",
+     "place": "Online, from the National Museum of Women in the Arts",
+     "blurb": "A relaxed 45-minute chat about artworks from the museum's collection, led by a museum educator. Free; sign up first to get your link.",
      "chips": [
       "Watch from home",
-      "$15"
+      "Free",
+      "Live online"
      ],
-     "url": "https://www.mfa.org/event/virtual-member-lecture-picasso-miro-dali",
-     "linkLabel": "Tickets"
+     "url": "https://nmwa.org/whats-on/calendar/art-chat-2026-12-11/",
+     "linkLabel": "Register"
     },
     {
      "title": "Pullman: From Factory Town to National Monument",
@@ -431,18 +462,34 @@
      "linkLabel": "Register"
     },
     {
-     "title": "The Spirits of the 12 Days of Christmas",
-     "start": "2026-12-29",
-     "end": "2026-12-29",
-     "when": "Tuesday, Dec 29 · 2 to 3:30 pm",
-     "place": "Online, from London",
-     "blurb": "A lecture on old British Christmas customs, hosted by Art Fund.",
+     "title": "Live Christmas in Rome: Piazza San Pietro",
+     "start": "2026-12-14",
+     "end": "2026-12-14",
+     "when": "Monday, Dec 14 · the booking page shows the start time in your own time zone",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "See the big Christmas tree and Nativity scene at St. Peter's Square with an archaeologist guide, from your favorite chair. Free, with captions available.",
      "chips": [
       "Watch from home",
-      "£11"
+      "Free",
+      "Live online"
      ],
-     "url": "https://www.artfund.org/explore/events/2026/12/29/liminal-time-the-spirits-of-the-12-days-of-christmas-benjamin-stimpson-zoom-6aeb199195e7b",
-     "linkLabel": "Details"
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
+    },
+    {
+     "title": "Colonialism Through Art: Five Centuries of History",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "when": "Thursday, Dec 17 · 2 to 3 pm Central (3 pm Eastern)",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "An art historian guides you through five centuries of history by way of maps, museum objects and the artists who answer back. Free, with captions and a chance to ask questions.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
     },
     {
      "title": "Live Virtual Tour of Quito, Ecuador",
@@ -460,19 +507,18 @@
      "linkLabel": "Reserve a seat"
     },
     {
-     "title": "Live Christmas in Rome: Piazza San Pietro",
-     "start": "2026-12-14",
-     "end": "2026-12-14",
-     "when": "Monday, Dec 14 · the booking page shows the start time in your own time zone",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "See the big Christmas tree and Nativity scene at St. Peter's Square with an archaeologist guide, from your favorite chair. Free, with captions available.",
+     "title": "The Spirits of the 12 Days of Christmas",
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "when": "Tuesday, Dec 29 · 2 to 3:30 pm",
+     "place": "Online, from London",
+     "blurb": "A lecture on old British Christmas customs, hosted by Art Fund.",
      "chips": [
       "Watch from home",
-      "Free",
-      "Live online"
+      "£11"
      ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
+     "url": "https://www.artfund.org/explore/events/2026/12/29/liminal-time-the-spirits-of-the-12-days-of-christmas-benjamin-stimpson-zoom-6aeb199195e7b",
+     "linkLabel": "Details"
     },
     {
      "title": "Texas Exes Lunchtime Lectures",
@@ -557,10 +603,10 @@
   },
   "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also streaming on HBO Max)",
   "lines": [
-   "Texas finished the regular season 10-3 and earned the No. 5 seed in the 12-team College Football Playoff, even after losing to Georgia in the SEC Championship Game.",
+   "Texas finished the regular season 10-3. It earned the No. 5 seed in the 12-team College Football Playoff, even after losing to Georgia in the SEC Championship Game.",
    "The Longhorns get a home game at Darrell K Royal-Texas Memorial Stadium, and this will be the first time Texas and Boise State have ever played each other.",
-   "This is Texas's third College Football Playoff trip in four years, and coach Sarkisian has now led the team to four 10-win seasons in a row.",
-   "If Texas wins, it will play fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena on Jan. 1."
+   "Boise State (11-2) is the Pac-12 champion and the top-ranked team from the smaller conferences. Early betting odds have Texas as a big favorite at home.",
+   "If Texas wins, it will play fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena at 7 p.m. Central on Jan. 1."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
