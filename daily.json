@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 67,
-  "low": 36,
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 78,
+  "low": 53,
   "sunrise": "7:17",
   "sunset": "17:31",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today is sunny and pleasant, with a high near 70 after a chilly morning in the 30s and 40s. It's a lovely afternoon for a sunny window, and you'll want a sweater again this evening.",
-   "url": "https://www.kvue.com/weather/",
-   "label": "KVUE"
+   "text": "Today looks sunny and warm in Austin, with a high in the upper 70s. Tomorrow turns cloudy and cooler, with highs near 60, so keep a sweater handy.",
+   "url": "https://www.foxweather.com/local-weather/texas/austin",
+   "label": "Fox Weather"
   },
   {
-   "text": "The Austin Trail of Lights is open at Zilker Park through December 23. Visitors can stroll through glowing light displays and tunnels, and the park also has Santa's House and Santa's Workshop.",
-   "url": "https://austin.culturemap.com/news/entertainment/weekend-events-12-10-2026/",
-   "label": "CultureMap Austin"
+   "text": "Ballet Austin's The Nutcracker has two shows today at the Long Center's Dell Hall, at 2:00 p.m. and 7:30 p.m. It's a lovely holiday tradition to have on the calendar.",
+   "url": "https://onestowatch.com/live/austin-weekend-events-december-11/",
+   "label": "Ones to Watch"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is on stage now, and it runs through December 23. It's a lovely holiday tradition to have on the calendar.",
-   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
-   "label": "KXAN"
+   "text": "The Armadillo Christmas Bazaar is open today, starting at 11:00 a.m. at the Palmer Events Center on Barton Springs Road. It's a cheerful place for handmade gifts and holiday treats.",
+   "url": "https://patch.com/texas/downtownaustin/calendar#expired_event",
+   "label": "Austin Patch"
   },
   {
-   "text": "Austin City Theatre is putting on Steel Magnolias, a funny and touching story of a bond between women, through December 20 at the Genesis Creative Collective. The Armadillo Christmas Bazaar also opens Saturday at the Palmer Events Center and runs through December 21.",
-   "url": "https://www.kxan.com/weather/weather-blog/austin-weekend-bazaars-theater-shows-arrive/",
-   "label": "KXAN"
+   "text": "The George Washington Carver Museum is hosting a free Santa Special today from noon to 3 p.m. There's a holiday vendor market, along with arts and crafts for children.",
+   "url": "https://austin.kidsoutandabout.com/content/free-things-do-weekend-and-around-austin",
+   "label": "Kids Out and About Austin"
   }
  ],
  "sections": [
@@ -320,21 +320,6 @@
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
     {
-     "title": "Holiday in Blue with the U.S. Air Force Band of the West",
-     "start": "2026-12-11",
-     "end": "2026-12-11",
-     "when": "Friday, Dec 11 · 7:30 pm",
-     "place": "Bates Recital Hall, Butler School of Music",
-     "blurb": "The Air Force band's annual holiday concert, free with a ticket reservation.",
-     "chips": [
-      "Free",
-      "Concert",
-      "Seated"
-     ],
-     "url": "https://www.eventbrite.com/e/holiday-in-blue-at-the-university-of-texas-at-austin-bates-recital-hall-tickets-2003021906442",
-     "linkLabel": "Reserve a seat"
-    },
-    {
      "title": "A Charlie Brown Christmas with the Austin Chamber Music Center",
      "start": "2026-12-13",
      "end": "2026-12-13",
@@ -431,21 +416,6 @@
    "icon": "screen",
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
-    {
-     "title": "Art Chat with the National Museum of Women in the Arts",
-     "start": "2026-12-11",
-     "end": "2026-12-11",
-     "when": "Friday, Dec 11 · 4 pm Central (5 pm Eastern)",
-     "place": "Online, from the National Museum of Women in the Arts",
-     "blurb": "A relaxed 45-minute chat about artworks from the museum's collection, led by a museum educator. Free; sign up first to get your link.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://nmwa.org/whats-on/calendar/art-chat-2026-12-11/",
-     "linkLabel": "Register"
-    },
     {
      "title": "Pullman: From Factory Town to National Monument",
      "start": "2026-12-12",
@@ -593,7 +563,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round",
+  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round next Saturday",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -603,9 +573,9 @@
   },
   "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also streaming on HBO Max)",
   "lines": [
-   "Texas finished the regular season 10-3. It earned the No. 5 seed in the 12-team College Football Playoff, even after losing to Georgia in the SEC Championship Game.",
-   "The Longhorns get a home game at Darrell K Royal-Texas Memorial Stadium, and this will be the first time Texas and Boise State have ever played each other.",
-   "Boise State (11-2) is the Pac-12 champion and the top-ranked team from the smaller conferences. Texas is favored by 21 points at home.",
+   "Texas lost to top-ranked Georgia 34-17 in the final SEC Championship Game in Atlanta on Dec. 5. That ended a six-game winning streak.",
+   "Texas finished the regular season 10-3 and earned the No. 5 seed in the 12-team playoff. That means a home game at Darrell K Royal-Texas Memorial Stadium, and it will be the first time Texas and Boise State have ever played each other.",
+   "Boise State (11-2) is the top-ranked team from the smaller conferences. Texas is favored by about 21 points at home.",
    "If Texas wins, it will play fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena at 7 p.m. Central on Jan. 1."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
