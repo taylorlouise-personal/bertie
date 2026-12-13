@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-12",
+ "updated": "2026-12-13",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 78,
-  "low": 53,
-  "sunrise": "7:17",
+  "condition": "rain",
+  "summary": "Rainy",
+  "high": 65,
+  "low": 43,
+  "sunrise": "7:18",
   "sunset": "17:31",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today looks sunny and warm in Austin, with a high in the upper 70s. Tomorrow turns cloudy and cooler, with highs near 60, so keep a sweater handy.",
-   "url": "https://www.foxweather.com/local-weather/texas/austin",
-   "label": "Fox Weather"
+   "text": "Today is cloudier and cooler in Austin, with a high near 60 and maybe a shower or two. Tonight turns clear and colder, with a low around 38, so a warm sweater or blanket is a good idea.",
+   "url": "https://www.accuweather.com/en/us/austin/78701/weather-forecast/351193",
+   "label": "AccuWeather"
   },
   {
-   "text": "Ballet Austin's The Nutcracker has two shows today at the Long Center's Dell Hall, at 2:00 p.m. and 7:30 p.m. It's a lovely holiday tradition to have on the calendar.",
+   "text": "Ballet Austin's The Nutcracker has a 2:00 p.m. show today at the Long Center's Dell Hall. It's a lovely holiday tradition to have on the calendar.",
+   "url": "https://austin-tx.events/shows/december/",
+   "label": "Austin Shows"
+  },
+  {
+   "text": "The Armadillo Christmas Bazaar is open today from 11:00 a.m. to 8:00 p.m. at the Palmer Events Center. Live music today includes Ruthie Foster and the Del Castillo Trio.",
    "url": "https://onestowatch.com/live/austin-weekend-events-december-11/",
    "label": "Ones to Watch"
   },
   {
-   "text": "The Armadillo Christmas Bazaar is open today, starting at 11:00 a.m. at the Palmer Events Center on Barton Springs Road. It's a cheerful place for handmade gifts and holiday treats.",
-   "url": "https://patch.com/texas/downtownaustin/calendar#expired_event",
-   "label": "Austin Patch"
-  },
-  {
-   "text": "The George Washington Carver Museum is hosting a free Santa Special today from noon to 3 p.m. There's a holiday vendor market, along with arts and crafts for children.",
-   "url": "https://austin.kidsoutandabout.com/content/free-things-do-weekend-and-around-austin",
-   "label": "Kids Out and About Austin"
+   "text": "The Umlauf Sculpture Garden is holding a free Family Day today from 11:00 a.m. to 4:00 p.m. It's a peaceful place for art lovers, though today is cool, so bundle up.",
+   "url": "https://austinfunforkids.com/austin-weekend-events/",
+   "label": "Austin Fun For Kids"
   }
  ],
  "sections": [
@@ -51,20 +51,6 @@
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
      "linkLabel": "More information"
-    },
-    {
-     "title": "The Holiday Market at ZACH",
-     "start": "2026-12-12",
-     "end": "2026-12-12",
-     "when": "Saturday, Dec 12 · 3 to 7 pm",
-     "place": "The People's Plaza at ZACH, 202 S Lamar",
-     "blurb": "Local makers, tasty treats and gifts, right outside the theater.",
-     "chips": [
-      "Free",
-      "Outdoors"
-     ],
-     "url": "https://www.zachtheater.org/plan-your-visit/the-market-at-zach/",
-     "linkLabel": "Details"
     },
     {
      "title": "The Holiday Market at ZACH",
@@ -417,21 +403,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Pullman: From Factory Town to National Monument",
-     "start": "2026-12-12",
-     "end": "2026-12-12",
-     "when": "Saturday, Dec 12 · 1 pm Central (2 pm Eastern)",
-     "place": "Online (Zoom), from the Victorian Society in America",
-     "blurb": "A talk on the charming brick company town built south of Chicago for railroad car workers, given by the curator of Glessner House. Free, with a recording available for two weeks afterward.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://victoriansociety.org/lectures-7/",
-     "linkLabel": "Register"
-    },
-    {
      "title": "Live Christmas in Rome: Piazza San Pietro",
      "start": "2026-12-14",
      "end": "2026-12-14",
@@ -573,10 +544,11 @@
   },
   "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also streaming on HBO Max)",
   "lines": [
-   "Texas lost to top-ranked Georgia 34-17 in the final SEC Championship Game in Atlanta on Dec. 5. That ended a six-game winning streak.",
-   "Texas finished the regular season 10-3 and earned the No. 5 seed in the 12-team playoff. That means a home game at Darrell K Royal-Texas Memorial Stadium, and it will be the first time Texas and Boise State have ever played each other.",
-   "Boise State (11-2) is the top-ranked team from the smaller conferences. Texas is favored by about 21 points at home.",
-   "If Texas wins, it will play fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena at 7 p.m. Central on Jan. 1."
+   "Texas lost to top-ranked Georgia 34-17 in the SEC Championship Game on Dec. 5. That loss cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
+   "Texas finished 10-3 and gets a home playoff game at Darrell K Royal-Texas Memorial Stadium. It will be the first time Texas and Boise State have ever played each other.",
+   "Boise State (11-2) earned its spot by winning the Pac-12 title game over San Diego State. Texas is favored by about three touchdowns at home.",
+   "Coach Sarkisian said he's excited to host another playoff game in Austin.",
+   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena at 7 p.m. Central on Jan. 1."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
