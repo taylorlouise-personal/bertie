@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-13",
+ "updated": "2026-12-14",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 65,
-  "low": 43,
-  "sunrise": "7:18",
-  "sunset": "17:31",
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 54,
+  "low": 38,
+  "sunrise": "7:19",
+  "sunset": "17:32",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today is cloudier and cooler in Austin, with a high near 60 and maybe a shower or two. Tonight turns clear and colder, with a low around 38, so a warm sweater or blanket is a good idea.",
+   "text": "Today is mostly sunny and cool in Austin, with a high near 58. Tonight will be clear and cold, with a low around 36, so a warm sweater or blanket is a good idea.",
    "url": "https://www.accuweather.com/en/us/austin/78701/weather-forecast/351193",
    "label": "AccuWeather"
   },
   {
-   "text": "Ballet Austin's The Nutcracker has a 2:00 p.m. show today at the Long Center's Dell Hall. It's a lovely holiday tradition to have on the calendar.",
-   "url": "https://austin-tx.events/shows/december/",
-   "label": "Austin Shows"
+   "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall through December 23. The Austin Symphony Orchestra plays the music live, with 16 performances in all.",
+   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
+   "label": "KXAN"
   },
   {
-   "text": "The Armadillo Christmas Bazaar is open today from 11:00 a.m. to 8:00 p.m. at the Palmer Events Center. Live music today includes Ruthie Foster and the Del Castillo Trio.",
-   "url": "https://onestowatch.com/live/austin-weekend-events-december-11/",
-   "label": "Ones to Watch"
+   "text": "The Austin Trail of Lights at Zilker Park is free for all ages on December 13 through 17. It runs through December 23.",
+   "url": "https://theaustinnewsletter.com/guides/christmas-events-in-austin",
+   "label": "The Austin Newsletter"
   },
   {
-   "text": "The Umlauf Sculpture Garden is holding a free Family Day today from 11:00 a.m. to 4:00 p.m. It's a peaceful place for art lovers, though today is cool, so bundle up.",
-   "url": "https://austinfunforkids.com/austin-weekend-events/",
-   "label": "Austin Fun For Kids"
+   "text": "The Armadillo Christmas Bazaar, with shopping, art and live music, runs December 12 through 21. It's a cheerful place to look for holiday gifts.",
+   "url": "https://austinrentalboats.com/christmas-things-to-do-austin/",
+   "label": "Austin Rental Boats"
   }
  ],
  "sections": [
@@ -94,6 +94,22 @@
       "Priced per car"
      ],
      "url": "https://austinot.com/drive-through-christmas-lights-austin",
+     "linkLabel": "More information"
+    },
+    {
+     "title": "Longhorn Lights at UT Austin",
+     "start": "2026-12-14",
+     "end": "2027-01-01",
+     "when": "Nightly through Jan 1 · 5 to 10 pm",
+     "todayWhen": "Tonight, 5 to 10 pm",
+     "place": "The Drag on Guadalupe Street, UT Austin campus",
+     "blurb": "More than 400,000 burnt orange and white lights glow on 24 old oak trees, a cheerful sight for any Longhorn fan. Austin's event listings give the Guadalupe Street spot, so check UT's page before you go.",
+     "chips": [
+      "Free",
+      "Evening",
+      "Longhorn spirit"
+     ],
+     "url": "https://austinot.com/austin-picks-december-14-to-december-17-2026",
      "linkLabel": "More information"
     }
    ]
@@ -190,6 +206,22 @@
      ],
      "url": "https://my.austinsymphony.org/1235",
      "linkLabel": "Tickets"
+    },
+    {
+     "title": "Cabaret of Holiday Songs with Austin Shakespeare",
+     "start": "2026-12-14",
+     "end": "2026-12-14",
+     "when": "Monday, Dec 14 · 7 pm",
+     "todayWhen": "Tonight at 7 pm",
+     "place": "Topfer Theatre lobby, ZACH Theatre, 202 S Lamar Blvd",
+     "blurb": "Pianist Claude Ducloux plays and sings holiday favorites alongside three young vocalists in a cozy, personal evening.",
+     "chips": [
+      "Indoors",
+      "Evening",
+      "$20"
+     ],
+     "url": "https://www.austinshakespeare.org/2026holiday-cabaret",
+     "linkLabel": "Details"
     }
    ]
   },
@@ -296,6 +328,20 @@
      ],
      "url": "https://blantonmuseum.org/permanent-collection/exhibitions/",
      "linkLabel": "More information"
+    },
+    {
+     "title": "H-E-B Free First Sunday at the Bullock",
+     "start": "2027-01-03",
+     "end": "2027-01-03",
+     "when": "Sunday, Jan 3 · free exhibit admission on the first Sunday of the month",
+     "place": "Bullock Texas State History Museum, 1800 N Congress Ave",
+     "blurb": "A free day to see the Story of Texas galleries and the new 1990s exhibit, with no ticket needed for the exhibits.",
+     "chips": [
+      "Free",
+      "Indoors"
+     ],
+     "url": "https://www.thestoryoftexas.com/visit/",
+     "linkLabel": "More information"
     }
    ]
   },
@@ -305,21 +351,6 @@
    "icon": "tower",
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
-    {
-     "title": "A Charlie Brown Christmas with the Austin Chamber Music Center",
-     "start": "2026-12-13",
-     "end": "2026-12-13",
-     "when": "Sunday, Dec 13 · 4 pm",
-     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
-     "blurb": "Live jazz plays the much-loved Charlie Brown Christmas tunes, and you can come early to meet Snoopy and enjoy a snack.",
-     "chips": [
-      "Concert",
-      "Seated",
-      "Tickets"
-     ],
-     "url": "https://texasperformingarts.org/event/acmc-charlie-brown-christmas/",
-     "linkLabel": "Tickets & times"
-    },
     {
      "title": "Ballet Afrique presents Duke Ellington's The Nutcracker Suite",
      "start": "2026-12-17",
@@ -381,6 +412,36 @@
      "linkLabel": "More information"
     },
     {
+     "title": "Sō Percussion with Caroline Shaw and Ringdown",
+     "start": "2027-01-15",
+     "end": "2027-01-15",
+     "when": "Friday, Jan 15 · 7:30 pm",
+     "place": "Texas Performing Arts, UT campus (the event page lists the hall)",
+     "blurb": "A striking theatrical concert by Sō Percussion with Pulitzer Prize-winning composer Caroline Shaw, a little further ahead but worth planning for.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets"
+     ],
+     "url": "https://texasperformingarts.org/",
+     "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "An Evening with Audra McDonald",
+     "start": "2027-01-17",
+     "end": "2027-01-17",
+     "when": "Sunday, Jan 17 · 6 pm",
+     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
+     "blurb": "One of Broadway's most celebrated stars makes her first appearance at Bass Concert Hall, in a concert with her band.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets"
+     ],
+     "url": "https://texasperformingarts.org/tpa-season-spotlight-audra-mcdonald-makes-her-bass-concert-hall-debut/",
+     "linkLabel": "Tickets & details"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -409,6 +470,36 @@
      "when": "Monday, Dec 14 · the booking page shows the start time in your own time zone",
      "place": "Online (Zoom), from World Virtual Tours",
      "blurb": "See the big Christmas tree and Nativity scene at St. Peter's Square with an archaeologist guide, from your favorite chair. Free, with captions available.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
+    },
+    {
+     "title": "Live Christmas in Paris: Galeries Lafayette",
+     "start": "2026-12-15",
+     "end": "2026-12-15",
+     "when": "Tuesday, Dec 15 · the booking page shows the start time in your own time zone",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "Join a live Christmas visit to Paris's famous Galeries Lafayette, a free holiday trip without leaving your chair.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
+    },
+    {
+     "title": "Salvador Dalí Masterpiece: The Persistence of Memory",
+     "start": "2026-12-16",
+     "end": "2026-12-16",
+     "when": "Wednesday, Dec 16 · the booking page shows the start time in your own time zone",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "A guide in Barcelona explores the secrets and stories behind Dalí's famous melting-clocks painting. Free, with captions and a chance to ask questions.",
      "chips": [
       "Watch from home",
       "Free",
@@ -534,7 +625,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round next Saturday",
+  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -542,13 +633,13 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also streaming on HBO Max)",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/TBS",
   "lines": [
-   "Texas lost to top-ranked Georgia 34-17 in the SEC Championship Game on Dec. 5. That loss cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
-   "Texas finished 10-3 and gets a home playoff game at Darrell K Royal-Texas Memorial Stadium. It will be the first time Texas and Boise State have ever played each other.",
-   "Boise State (11-2) earned its spot by winning the Pac-12 title game over San Diego State. Texas is favored by about three touchdowns at home.",
+   "Texas lost to top-ranked Georgia in the SEC Championship Game. That cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
+   "Texas is 10-3 and gets a home playoff game this Saturday. It will be the first time Texas and Boise State have ever played each other.",
+   "Boise State (11-2) earned its spot by winning the Pac-12 championship game over San Diego State. Texas is a heavy favorite, by about three touchdowns.",
    "Coach Sarkisian said he's excited to host another playoff game in Austin.",
-   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl in Pasadena at 7 p.m. Central on Jan. 1."
+   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
