@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 54,
-  "low": 38,
+  "condition": "sunny",
+  "summary": "Sunny and chilly",
+  "high": 58,
+  "low": 36,
   "sunrise": "7:19",
   "sunset": "17:32",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today is mostly sunny and cool in Austin, with a high near 58. Tonight will be clear and cold, with a low around 36, so a warm sweater or blanket is a good idea.",
-   "url": "https://www.accuweather.com/en/us/austin/78701/weather-forecast/351193",
-   "label": "AccuWeather"
+   "text": "A freeze warning ran this morning, but Austin is sunny today with a high near 58. Tonight will be clear and cold with a low around 34, so a warm sweater or blanket is a good idea.",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=30.26759000000004&lon=-97.74298999999996",
+   "label": "National Weather Service"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall through December 23. The Austin Symphony Orchestra plays the music live, with 16 performances in all.",
+   "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall through December 23. There are 16 performances in all.",
    "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
    "label": "KXAN"
   },
   {
-   "text": "The Austin Trail of Lights at Zilker Park is free for all ages on December 13 through 17. It runs through December 23.",
-   "url": "https://theaustinnewsletter.com/guides/christmas-events-in-austin",
-   "label": "The Austin Newsletter"
+   "text": "Longhorn Lights, a free holiday light display at UT Austin and The Drag, is on this Monday and Tuesday. It's a pretty way to see the season's lights.",
+   "url": "https://austinot.com/austin-picks-december-14-to-december-17-2026",
+   "label": "Austin Picks"
   },
   {
-   "text": "The Armadillo Christmas Bazaar, with shopping, art and live music, runs December 12 through 21. It's a cheerful place to look for holiday gifts.",
-   "url": "https://austinrentalboats.com/christmas-things-to-do-austin/",
-   "label": "Austin Rental Boats"
+   "text": "The Blue Genie Art Bazaar is back for its 26th annual holiday market and runs through December 24. It's a cheerful place to look for handmade gifts.",
+   "url": "https://do512.com/holidayevents",
+   "label": "Do512"
   }
  ],
  "sections": [
@@ -206,22 +206,6 @@
      ],
      "url": "https://my.austinsymphony.org/1235",
      "linkLabel": "Tickets"
-    },
-    {
-     "title": "Cabaret of Holiday Songs with Austin Shakespeare",
-     "start": "2026-12-14",
-     "end": "2026-12-14",
-     "when": "Monday, Dec 14 · 7 pm",
-     "todayWhen": "Tonight at 7 pm",
-     "place": "Topfer Theatre lobby, ZACH Theatre, 202 S Lamar Blvd",
-     "blurb": "Pianist Claude Ducloux plays and sings holiday favorites alongside three young vocalists in a cozy, personal evening.",
-     "chips": [
-      "Indoors",
-      "Evening",
-      "$20"
-     ],
-     "url": "https://www.austinshakespeare.org/2026holiday-cabaret",
-     "linkLabel": "Details"
     }
    ]
   },
@@ -464,21 +448,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Live Christmas in Rome: Piazza San Pietro",
-     "start": "2026-12-14",
-     "end": "2026-12-14",
-     "when": "Monday, Dec 14 · the booking page shows the start time in your own time zone",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "See the big Christmas tree and Nativity scene at St. Peter's Square with an archaeologist guide, from your favorite chair. Free, with captions available.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
-    {
      "title": "Live Christmas in Paris: Galeries Lafayette",
      "start": "2026-12-15",
      "end": "2026-12-15",
@@ -625,7 +594,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 5 Texas will host No. 12 Boise State in the College Football Playoff first round on Saturday",
+  "headline": "No. 5 Texas hosts No. 12 Boise State in the College Football Playoff first round on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -633,13 +602,12 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/TBS",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/HBO Max",
   "lines": [
-   "Texas lost to top-ranked Georgia in the SEC Championship Game. That cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
-   "Texas is 10-3 and gets a home playoff game this Saturday. It will be the first time Texas and Boise State have ever played each other.",
-   "Boise State (11-2) earned its spot by winning the Pac-12 championship game over San Diego State. Texas is a heavy favorite, by about three touchdowns.",
-   "Coach Sarkisian said he's excited to host another playoff game in Austin.",
-   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1."
+   "Texas lost to Georgia in the SEC Championship Game. That cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
+   "Texas (10-3) gets a home playoff game this Saturday against Boise State (11-2). It will be the first time the two teams have ever played each other, and Texas is a big favorite.",
+   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1 at 7 p.m. Central.",
+   "Basketball news too: the No. 3 men's team is 11-0 after beating Miami 85-80 in overtime on Saturday, and the women's team is 12-0 after a 102-51 win over UTRGV on Sunday."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
