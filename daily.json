@@ -1,19 +1,19 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "weather": {
   "condition": "sunny",
-  "summary": "Sunny and chilly",
-  "high": 58,
-  "low": 36,
-  "sunrise": "7:19",
+  "summary": "Sunny and mild",
+  "high": 68,
+  "low": 34,
+  "sunrise": "7:20",
   "sunset": "17:32",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "A freeze warning ran this morning, but Austin is sunny today with a high near 58. Tonight will be clear and cold with a low around 34, so a warm sweater or blanket is a good idea.",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=30.26759000000004&lon=-97.74298999999996",
-   "label": "National Weather Service"
+   "text": "Austin is sunny today with a high near 55 and no rain expected. Tonight will be clear and cold, with a low around 34, so a warm sweater or blanket is a good idea.",
+   "url": "https://weather.com/en-NA/us/texas/city/austin/today",
+   "label": "The Weather Channel"
   },
   {
    "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall through December 23. There are 16 performances in all.",
@@ -21,9 +21,9 @@
    "label": "KXAN"
   },
   {
-   "text": "Longhorn Lights, a free holiday light display at UT Austin and The Drag, is on this Monday and Tuesday. It's a pretty way to see the season's lights.",
-   "url": "https://austinot.com/austin-picks-december-14-to-december-17-2026",
-   "label": "Austin Picks"
+   "text": "The Austin Trail of Lights is open at Zilker Park through December 23. It has holiday lights, live music and shopping.",
+   "url": "https://austin.culturemap.com/news/entertainment/weekend-events-12-10-2026/",
+   "label": "CultureMap Austin"
   },
   {
    "text": "The Blue Genie Art Bazaar is back for its 26th annual holiday market and runs through December 24. It's a cheerful place to look for handmade gifts.",
@@ -448,21 +448,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Live Christmas in Paris: Galeries Lafayette",
-     "start": "2026-12-15",
-     "end": "2026-12-15",
-     "when": "Tuesday, Dec 15 · the booking page shows the start time in your own time zone",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "Join a live Christmas visit to Paris's famous Galeries Lafayette, a free holiday trip without leaving your chair.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
-    {
      "title": "Salvador Dalí Masterpiece: The Persistence of Memory",
      "start": "2026-12-16",
      "end": "2026-12-16",
@@ -605,9 +590,9 @@
   "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/HBO Max",
   "lines": [
    "Texas lost to Georgia in the SEC Championship Game. That cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
-   "Texas (10-3) gets a home playoff game this Saturday against Boise State (11-2). It will be the first time the two teams have ever played each other, and Texas is a big favorite.",
+   "Texas (10-3) gets a home playoff game this Saturday against Boise State (11-2). Texas is a big favorite, by about 18 points according to the betting line.",
    "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1 at 7 p.m. Central.",
-   "Basketball news too: the No. 3 men's team is 11-0 after beating Miami 85-80 in overtime on Saturday, and the women's team is 12-0 after a 102-51 win over UTRGV on Sunday."
+   "Basketball tonight: the unbeaten Longhorn men (11-0, ranked No. 2 by one report) host Memphis at Moody Center at 8 p.m. Central on ESPN2. They won their last game, 85-80 in overtime over Miami, on Saturday."
   ],
   "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
  }
