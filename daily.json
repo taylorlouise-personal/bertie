@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "weather": {
-  "condition": "sunny",
-  "summary": "Sunny and mild",
-  "high": 68,
-  "low": 34,
-  "sunrise": "7:20",
-  "sunset": "17:32",
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 61,
+  "low": 42,
+  "sunrise": "7:21",
+  "sunset": "17:33",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin is sunny today with a high near 55 and no rain expected. Tonight will be clear and cold, with a low around 34, so a warm sweater or blanket is a good idea.",
-   "url": "https://weather.com/en-NA/us/texas/city/austin/today",
-   "label": "The Weather Channel"
+   "text": "Austin is mostly sunny today, with a high near 61 and a chilly low around 34 tonight. A warm sweater is a good idea if you're heading out.",
+   "url": "https://www.wunderground.com/weather/us/tx/austin",
+   "label": "Weather Underground"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is playing at the Long Center's Dell Hall through December 23. There are 16 performances in all.",
+   "text": "Ballet Austin's The Nutcracker is playing through December 23. It's a lovely way to enjoy the season.",
    "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
    "label": "KXAN"
   },
   {
-   "text": "The Austin Trail of Lights is open at Zilker Park through December 23. It has holiday lights, live music and shopping.",
-   "url": "https://austin.culturemap.com/news/entertainment/weekend-events-12-10-2026/",
-   "label": "CultureMap Austin"
+   "text": "The Austin Trail of Lights is open at Zilker Park through December 23.",
+   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
+   "label": "KXAN"
   },
   {
    "text": "The Blue Genie Art Bazaar is back for its 26th annual holiday market and runs through December 24. It's a cheerful place to look for handmade gifts.",
@@ -111,6 +111,21 @@
      ],
      "url": "https://austinot.com/austin-picks-december-14-to-december-17-2026",
      "linkLabel": "More information"
+    },
+    {
+     "title": "Mozart's Festival of Lights on Lake Austin",
+     "start": "2026-11-21",
+     "end": "2027-01-03",
+     "when": "Nightly through Jan 3 · shows on the hour from 6 pm",
+     "place": "Mozart's Coffee Roasters, 3825 Lake Austin Blvd",
+     "blurb": "More than 2 million lights dance to holiday music beside the lake, with a lakeside coffee shop to warm up in. Ramps connect the main deck and café, and a weeknight is usually calmer.",
+     "chips": [
+      "Evening",
+      "Lakeside",
+      "General admission $8"
+     ],
+     "url": "https://mozartscoffee.com/pages/annual-christmas-light-show",
+     "linkLabel": "More information"
     }
    ]
   },
@@ -193,19 +208,34 @@
      "linkLabel": "Tickets"
     },
     {
-     "title": "Elf in Concert with the Austin Symphony",
-     "start": "2026-12-15",
-     "end": "2026-12-16",
-     "when": "Tue Dec 15 and Wed Dec 16 · 7:30 pm",
-     "place": "Dell Hall, Long Center, 701 W Riverside Dr",
-     "blurb": "The Austin Symphony plays the film's score live while the whole movie plays on the big screen, a cheerful holiday evening.",
+     "title": "The Lion, the Witch and the Wardrobe",
+     "start": "2026-12-08",
+     "end": "2027-01-24",
+     "when": "Now playing into January · check ZACH for show times",
+     "place": "ZACH Theatre, 202 S Lamar Blvd",
+     "blurb": "Two actors conjure Narnia in an imaginative staging of C.S. Lewis's classic, a lovely outing to share with a grandchild.",
      "chips": [
       "Seated",
       "Indoors",
-      "Evening"
+      "Family show"
      ],
-     "url": "https://my.austinsymphony.org/1235",
-     "linkLabel": "Tickets"
+     "url": "https://www.zachtheater.org/tickets/shows/",
+     "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "Phantom of the Opera",
+     "start": "2027-01-20",
+     "end": "2027-01-31",
+     "when": "Jan 20 to 31 · matinees Thu Jan 21 at 1 pm and Sat Jan 23 at 2 pm · about 2½ hours with one intermission",
+     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
+     "blurb": "Andrew Lloyd Webber's legendary musical returns in a freshly revived touring production, a little further ahead but worth planning for.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Tickets"
+     ],
+     "url": "https://texasperformingarts.org/event/phantom-of-the-opera-broadway-austin-2027/",
+     "linkLabel": "Tickets & times"
     }
    ]
   },
@@ -426,6 +456,21 @@
      "linkLabel": "Tickets & details"
     },
     {
+     "title": "China Whisperers: The Voices that have Shaped America's Views of Its Chief Geopolitical Rival",
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "when": "Wednesday, Jan 13 · 3:30 to 5 pm",
+     "place": "Bass Lecture Hall, LBJ School of Public Affairs, UT campus",
+     "blurb": "An afternoon talk at the LBJ School for anyone who enjoys a thoughtful lecture; check the calendar page for details before you go.",
+     "chips": [
+      "Lecture",
+      "Indoors",
+      "Afternoon"
+     ],
+     "url": "https://calendar.utexas.edu/",
+     "linkLabel": "More information"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -448,12 +493,12 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Salvador Dalí Masterpiece: The Persistence of Memory",
-     "start": "2026-12-16",
-     "end": "2026-12-16",
-     "when": "Wednesday, Dec 16 · the booking page shows the start time in your own time zone",
+     "title": "Colonialism Through Art: Five Centuries of History",
+     "start": "2026-12-17",
+     "end": "2026-12-17",
+     "when": "Thursday, Dec 17 · 2 to 3 pm Central (3 pm Eastern)",
      "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "A guide in Barcelona explores the secrets and stories behind Dalí's famous melting-clocks painting. Free, with captions and a chance to ask questions.",
+     "blurb": "An art historian guides you through five centuries of history by way of maps, museum objects and the artists who answer back. Free, with captions and a chance to ask questions.",
      "chips": [
       "Watch from home",
       "Free",
@@ -463,12 +508,28 @@
      "linkLabel": "Reserve a seat"
     },
     {
-     "title": "Colonialism Through Art: Five Centuries of History",
+     "title": "Dylan Thomas, Poet and Broadcaster",
      "start": "2026-12-17",
      "end": "2026-12-17",
-     "when": "Thursday, Dec 17 · 2 to 3 pm Central (3 pm Eastern)",
+     "when": "Thursday, Dec 17 · 5:30 to 6:45 pm Central (6:30 pm Eastern)",
+     "todayWhen": "Tonight, 5:30 to 6:45 pm Central",
+     "place": "Online lecture, from Smithsonian Associates",
+     "blurb": "A live evening talk on the Welsh poet and his voice on the radio, a treat for anyone who loves poetry and books.",
+     "chips": [
+      "Watch from home",
+      "Live online",
+      "Poetry"
+     ],
+     "url": "https://smithsonianassociates.org/ticketing/online/",
+     "linkLabel": "Details"
+    },
+    {
+     "title": "Genghis Khan: From Steppe Horseman to World Emperor",
+     "start": "2026-12-22",
+     "end": "2026-12-22",
+     "when": "Tuesday, Dec 22 · 2 pm Central (3 pm Eastern)",
      "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "An art historian guides you through five centuries of history by way of maps, museum objects and the artists who answer back. Free, with captions and a chance to ask questions.",
+     "blurb": "A live talk on how a leader from the Mongolian steppe built the largest land empire in history, with closed captions and time for your questions.",
      "chips": [
       "Watch from home",
       "Free",
@@ -579,7 +640,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 5 Texas hosts No. 12 Boise State in the College Football Playoff first round on Saturday",
+  "headline": "No. 2 Texas men's basketball stays unbeaten at 12-0 with an 88-76 win over Memphis, and the football team hosts Boise State in the playoff on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -589,11 +650,11 @@
   },
   "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/HBO Max",
   "lines": [
-   "Texas lost to Georgia in the SEC Championship Game. That cost the Longhorns a first-round bye, and they dropped to No. 5 in the final playoff rankings.",
-   "Texas (10-3) gets a home playoff game this Saturday against Boise State (11-2). Texas is a big favorite, by about 18 points according to the betting line.",
-   "If Texas wins, it will face fourth-seeded Wake Forest in the quarterfinals at the Rose Bowl on Jan. 1 at 7 p.m. Central.",
-   "Basketball tonight: the unbeaten Longhorn men (11-0, ranked No. 2 by one report) host Memphis at Moody Center at 8 p.m. Central on ESPN2. They won their last game, 85-80 in overtime over Miami, on Saturday."
+   "Last night the No. 2 Longhorn men's basketball team beat Memphis 88-76 at Moody Center. That keeps them unbeaten at 12-0.",
+   "Center Matas Vokietaitis led the way with 27 points and 13 rebounds. The Longhorn bench also outscored Memphis's bench 30 to 3.",
+   "In football, Texas lost to Georgia 34-17 in the SEC Championship Game on Dec. 5. Now the No. 5 Longhorns host No. 12 Boise State in the first round of the College Football Playoff on Saturday.",
+   "Texas is an 18.5-point favorite, and it will be the first time these two teams have ever played each other."
   ],
-  "url": "https://texaslonghorns.com/news/2026/12/6/no-5-football-to-host-no-12-boise-state-in-college-football-playoff-first-round"
+  "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76"
  }
 }
