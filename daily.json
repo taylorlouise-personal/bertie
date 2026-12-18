@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "weather": {
   "condition": "cloudy",
   "summary": "Cloudy",
-  "high": 61,
-  "low": 42,
+  "high": 68,
+  "low": 35,
   "sunrise": "7:21",
   "sunset": "17:33",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin is mostly sunny today, with a high near 61 and a chilly low around 34 tonight. A warm sweater is a good idea if you're heading out.",
-   "url": "https://www.wunderground.com/weather/us/tx/austin",
-   "label": "Weather Underground"
+   "text": "Austin should be mostly sunny today, with a high in the mid 60s and a chilly low in the mid 30s tonight. A warm sweater is a good idea if you head out.",
+   "url": "https://www.foxweather.com/local-weather/texas/austin",
+   "label": "Fox Weather"
   },
   {
-   "text": "Ballet Austin's The Nutcracker is playing through December 23. It's a lovely way to enjoy the season.",
+   "text": "Ballet Austin's The Nutcracker runs through December 23. It's a lovely way to enjoy the season.",
    "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
    "label": "KXAN"
   },
   {
-   "text": "The Austin Trail of Lights is open at Zilker Park through December 23.",
-   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
-   "label": "KXAN"
+   "text": "Free holiday picks this weekend include Longhorn Lights at UT Austin, the Blue Genie Art Bazaar, and The Holiday Market at Zach. You can enjoy dazzling displays and browse local art and handmade gifts.",
+   "url": "https://austinot.com/things-to-do-in-austin-this-weekend-tx-fun-free-events-activities-couples-near-me",
+   "label": "Austin Of Things"
   },
   {
-   "text": "The Blue Genie Art Bazaar is back for its 26th annual holiday market and runs through December 24. It's a cheerful place to look for handmade gifts.",
-   "url": "https://do512.com/holidayevents",
-   "label": "Do512"
+   "text": "The Armadillo Christmas Bazaar at the Palmer Events Center is also on the list of weekend holiday fun in Austin.",
+   "url": "https://austinot.com/things-to-do-in-austin-this-weekend-tx-fun-free-events-activities-couples-near-me",
+   "label": "Austin Of Things"
   }
  ],
  "sections": [
@@ -175,21 +175,6 @@
       "Indoors"
      ],
      "url": "https://balletaustin.org/performances/the-nutcracker/",
-     "linkLabel": "Tickets & times"
-    },
-    {
-     "title": "White Christmas, with snow effects",
-     "start": "2026-12-09",
-     "end": "2026-12-17",
-     "when": "Wed Dec 9, Sun Dec 13 and Thu Dec 17 · 7 pm",
-     "place": "The State Theatre, downtown (Paramount programming)",
-     "blurb": "The beloved 1954 Christmas film on the big screen, with special effects including falling snow.",
-     "chips": [
-      "Seated",
-      "Indoors",
-      "Classic film"
-     ],
-     "url": "https://www.austintheatre.org/learn-engage/family-series/",
      "linkLabel": "Tickets & times"
     },
     {
@@ -366,21 +351,6 @@
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
     {
-     "title": "Ballet Afrique presents Duke Ellington's The Nutcracker Suite",
-     "start": "2026-12-17",
-     "end": "2026-12-17",
-     "when": "Thursday, Dec 17 · check the Texas Performing Arts page for the start time",
-     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
-     "blurb": "Ballet Afrique dances to Duke Ellington's own take on the Nutcracker music, a fresh holiday treat for ballet lovers.",
-     "chips": [
-      "Seated",
-      "Indoors",
-      "Tickets"
-     ],
-     "url": "https://texasperformingarts.org/events/events/",
-     "linkLabel": "Tickets & times"
-    },
-    {
      "title": "Glenn Miller Orchestra: In the Christmas Mood",
      "start": "2026-12-20",
      "end": "2026-12-20",
@@ -492,37 +462,6 @@
    "icon": "screen",
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
-    {
-     "title": "Colonialism Through Art: Five Centuries of History",
-     "start": "2026-12-17",
-     "end": "2026-12-17",
-     "when": "Thursday, Dec 17 · 2 to 3 pm Central (3 pm Eastern)",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "An art historian guides you through five centuries of history by way of maps, museum objects and the artists who answer back. Free, with captions and a chance to ask questions.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
-    {
-     "title": "Dylan Thomas, Poet and Broadcaster",
-     "start": "2026-12-17",
-     "end": "2026-12-17",
-     "when": "Thursday, Dec 17 · 5:30 to 6:45 pm Central (6:30 pm Eastern)",
-     "todayWhen": "Tonight, 5:30 to 6:45 pm Central",
-     "place": "Online lecture, from Smithsonian Associates",
-     "blurb": "A live evening talk on the Welsh poet and his voice on the radio, a treat for anyone who loves poetry and books.",
-     "chips": [
-      "Watch from home",
-      "Live online",
-      "Poetry"
-     ],
-     "url": "https://smithsonianassociates.org/ticketing/online/",
-     "linkLabel": "Details"
-    },
     {
      "title": "Genghis Khan: From Steppe Horseman to World Emperor",
      "start": "2026-12-22",
@@ -640,7 +579,7 @@
   }
  ],
  "longhorns": {
-  "headline": "No. 2 Texas men's basketball stays unbeaten at 12-0 with an 88-76 win over Memphis, and the football team hosts Boise State in the playoff on Saturday",
+  "headline": "No. 2 Texas men's basketball stays unbeaten at 12-0, and the football team hosts Boise State in the playoff on Saturday",
   "last": {
    "us": "Texas",
    "usScore": 17,
@@ -648,13 +587,13 @@
    "themScore": 34,
    "date": "Saturday, Dec 5"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT/HBO Max",
+  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also TBS and truTV; streaming on HBO Max)",
   "lines": [
-   "Last night the No. 2 Longhorn men's basketball team beat Memphis 88-76 at Moody Center. That keeps them unbeaten at 12-0.",
-   "Center Matas Vokietaitis led the way with 27 points and 13 rebounds. The Longhorn bench also outscored Memphis's bench 30 to 3.",
+   "On Wednesday night, the No. 2 Longhorn men's basketball team beat Memphis 88-76 at Moody Center. That keeps them unbeaten at 12-0.",
+   "Center Matas Vokietaitis led the way with 27 points and 13 rebounds. It was his seventh double-double of the season.",
    "In football, Texas lost to Georgia 34-17 in the SEC Championship Game on Dec. 5. Now the No. 5 Longhorns host No. 12 Boise State in the first round of the College Football Playoff on Saturday.",
-   "Texas is an 18.5-point favorite, and it will be the first time these two teams have ever played each other."
+   "This will be the first time these two teams have ever met. Texas is an 18.5-point favorite, and the winner goes on to play Wake Forest in the Rose Bowl."
   ],
-  "url": "https://texaslonghorns.com/news/2026/12/17/no-2-2-mens-basketball-defeats-memphis-88-76"
+  "url": "https://www.si.com/college/texas/football/kickoff-time-tv-details-released-for-texas-vs-boise-state-cfp-first-round"
  }
 }
