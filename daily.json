@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "weather": {
   "condition": "cloudy",
   "summary": "Cloudy",
-  "high": 63,
-  "low": 37,
+  "high": 64,
+  "low": 49,
   "sunrise": "7:22",
   "sunset": "17:34",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin should be sunny today, with a high in the low to mid 60s. Tonight will be partly cloudy and a little milder, with a low around 43, so a light sweater should be enough.",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=30.26759000000004&lon=-97.74298999999996",
-   "label": "National Weather Service"
+   "text": "Austin looks cloudy and mild today, with a high around 69. Monday and Tuesday should be even warmer, with highs in the low to mid 70s.",
+   "url": "https://weather.com/us/texas/city/austin/tenday",
+   "label": "The Weather Channel"
   },
   {
-   "text": "Ballet Austin's The Nutcracker runs through December 23. It's a lovely way to enjoy the season.",
-   "url": "https://www.kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
+   "text": "Ballet Austin's The Nutcracker has a 2 p.m. show today at the Long Center, with live music from the Austin Symphony Orchestra. The run goes through December 23.",
+   "url": "https://cbsaustin.com/news/local/weekend-check-dec-18-20-holiday-lights-live-shows-and-last-minute-gifts-around-austin",
+   "label": "CBS Austin"
+  },
+  {
+   "text": "Zach Theatre's musical version of A Christmas Carol is playing at the Topfer Theater through December 27. It would make a cozy holiday outing.",
+   "url": "https://cbsaustin.com/news/local/weekend-check-dec-18-20-holiday-lights-live-shows-and-last-minute-gifts-around-austin",
+   "label": "CBS Austin"
+  },
+  {
+   "text": "The Armadillo Christmas Bazaar at the Palmer Events Center, with handmade gifts, original art and live music, is on this weekend. Today is the last day. The Trail of Lights at Zilker Park runs through Wednesday, December 23.",
+   "url": "https://kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
    "label": "KXAN"
-  },
-  {
-   "text": "Free holiday picks this weekend include Longhorn Lights at UT Austin, the Blue Genie Art Bazaar, and The Holiday Market at Zach. You can enjoy holiday displays, local art and handmade gifts.",
-   "url": "https://austinot.com/things-to-do-in-austin-this-weekend-tx-fun-free-events-activities-couples-near-me",
-   "label": "Austin Of Things"
-  },
-  {
-   "text": "The Armadillo Christmas Bazaar is also on the list of holiday fun in Austin this weekend, December 18 to 20.",
-   "url": "https://austinot.com/things-to-do-in-austin-this-weekend-tx-fun-free-events-activities-couples-near-me",
-   "label": "Austin Of Things"
   }
  ],
  "sections": [
@@ -51,20 +51,6 @@
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
      "linkLabel": "More information"
-    },
-    {
-     "title": "The Holiday Market at ZACH",
-     "start": "2026-12-19",
-     "end": "2026-12-19",
-     "when": "Saturday, Dec 19 · 3 to 7 pm",
-     "place": "The People's Plaza at ZACH, 202 S Lamar",
-     "blurb": "The last market of the season, a nice pairing with an afternoon show.",
-     "chips": [
-      "Free",
-      "Outdoors"
-     ],
-     "url": "https://www.zachtheater.org/plan-your-visit/the-market-at-zach/",
-     "linkLabel": "Details"
     },
     {
      "title": "Free Day at Zilker Botanical Garden",
@@ -176,21 +162,6 @@
      ],
      "url": "https://balletaustin.org/performances/the-nutcracker/",
      "linkLabel": "Tickets & times"
-    },
-    {
-     "title": "Kat Edmonson: Have Your Merry Christmas With Me",
-     "start": "2026-12-18",
-     "end": "2026-12-19",
-     "when": "Fri Dec 18 and Sat Dec 19 · 8 pm (doors 7 pm)",
-     "place": "The State Theatre, Paramount Theatre, downtown",
-     "blurb": "Vocalist Kat Edmonson brings sparkling holiday songs from her new Christmas album.",
-     "chips": [
-      "Seated",
-      "Indoors",
-      "Evening"
-     ],
-     "url": "https://tickets.austintheatre.org/14189",
-     "linkLabel": "Tickets"
     },
     {
      "title": "The Lion, the Witch and the Wardrobe",
@@ -579,21 +550,21 @@
   }
  ],
  "longhorns": {
-  "headline": "Game day! The Longhorns host Boise State in the College Football Playoff this afternoon",
+  "headline": "Hook 'em! Texas beat Boise State 44-18 and is headed to the Rose Bowl",
   "last": {
    "us": "Texas",
-   "usScore": 17,
-   "them": "Georgia",
-   "themScore": 34,
-   "date": "Saturday, Dec 5"
+   "usScore": 44,
+   "them": "Boise State",
+   "themScore": 18,
+   "date": "Saturday, Dec 19"
   },
-  "next": "Saturday, Dec 19 at 2:30 p.m. Central vs. Boise State at home at Darrell K Royal-Texas Memorial Stadium in Austin, on TNT (also TBS and truTV)",
+  "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
-   "The No. 5 Longhorns (10-3) host No. 12 Boise State (11-2) this afternoon in the first round of the College Football Playoff. It's the first time these two teams have ever played each other.",
-   "Texas is a big favorite, by more than two touchdowns according to the betting odds. The winner goes on to play fourth-seeded Wake Forest in the Rose Bowl.",
-   "Texas's last game was a 34-17 loss to Georgia in the SEC Championship Game on Dec. 5.",
-   "In basketball, the Longhorn men beat Memphis 88-76 on Wednesday to stay unbeaten at 12-0. Center Matas Vokietaitis scored 27 points and grabbed 13 rebounds. They play Prairie View A&M at Moody Center on Monday at 7 p.m. Central."
+   "The No. 5 Longhorns (11-3) won their College Football Playoff opener at home yesterday. They led 24-0 at halftime.",
+   "Receiver Ryan Wingo caught seven passes for 105 yards and a program-record three touchdowns in a postseason game. Quarterback Arch Manning threw all three of those touchdown passes to him.",
+   "Running back Derrek Cooper ran for 143 yards and a long touchdown.",
+   "Next up is the Rose Bowl on New Year's Day against No. 4 Wake Forest (12-1), the ACC champion. Texas has played them only once before, winning in 1973."
   ],
-  "url": "https://www.nbcsports.com/college-football/news/how-to-watch-boise-state-vs-texas-tv-info-kickoff-time-preview-storylines-for-2026-27-cfp-first-round"
+  "url": "https://texaslonghorns.com/news/2026/12/19/no-5-8-5-football-defeats-no-21-23-nr-boise-state-44-18-in-college-football-playoff-opening-round"
  }
 }
