@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-20",
+ "updated": "2026-12-21",
  "weather": {
   "condition": "cloudy",
   "summary": "Cloudy",
-  "high": 64,
-  "low": 49,
-  "sunrise": "7:22",
-  "sunset": "17:34",
+  "high": 70,
+  "low": 61,
+  "sunrise": "7:23",
+  "sunset": "17:35",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin looks cloudy and mild today, with a high around 69. Monday and Tuesday should be even warmer, with highs in the low to mid 70s.",
-   "url": "https://weather.com/us/texas/city/austin/tenday",
-   "label": "The Weather Channel"
+   "text": "Austin looks partly cloudy and mild today, with a high in the low 70s. Tuesday should bring plenty of sunshine and another high in the low 70s.",
+   "url": "https://www.foxweather.com/local-weather/texas/austin",
+   "label": "Fox Weather"
   },
   {
-   "text": "Ballet Austin's The Nutcracker has a 2 p.m. show today at the Long Center, with live music from the Austin Symphony Orchestra. The run goes through December 23.",
-   "url": "https://cbsaustin.com/news/local/weekend-check-dec-18-20-holiday-lights-live-shows-and-last-minute-gifts-around-austin",
-   "label": "CBS Austin"
+   "text": "Ballet Austin's The Nutcracker, with live music from the Austin Symphony Orchestra, is in its final days at the Long Center. The last performance is Wednesday, December 23.",
+   "url": "https://www.kxan.com/central-texas/central-texas-holiday-events-2026/",
+   "label": "KXAN"
+  },
+  {
+   "text": "The Trail of Lights at Zilker Park runs through Wednesday, December 23. It has more than 2 million lights, glowing trees and holiday displays, plus a visit with Santa.",
+   "url": "https://do512family.com/best-holiday-family-events-austin/",
+   "label": "Do512 Family"
   },
   {
    "text": "Zach Theatre's musical version of A Christmas Carol is playing at the Topfer Theater through December 27. It would make a cozy holiday outing.",
    "url": "https://cbsaustin.com/news/local/weekend-check-dec-18-20-holiday-lights-live-shows-and-last-minute-gifts-around-austin",
    "label": "CBS Austin"
-  },
-  {
-   "text": "The Armadillo Christmas Bazaar at the Palmer Events Center, with handmade gifts, original art and live music, is on this weekend. Today is the last day. The Trail of Lights at Zilker Park runs through Wednesday, December 23.",
-   "url": "https://kxan.com/news/local/austin/austin-weekend-holiday-musical-events-arrive/",
-   "label": "KXAN"
   }
  ],
  "sections": [
@@ -192,6 +192,22 @@
      ],
      "url": "https://texasperformingarts.org/event/phantom-of-the-opera-broadway-austin-2027/",
      "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "Austin Symphony Orchestra: Pictures at an Exhibition",
+     "start": "2027-01-15",
+     "end": "2027-01-17",
+     "when": "Fri Jan 15 in the evening · Sun Jan 17 at 2 pm",
+     "place": "Dell Hall, The Long Center, 701 W Riverside Dr",
+     "blurb": "The Austin Symphony plays Mussorgsky's colorful musical walk through a picture gallery, and the Sunday afternoon matinee is an easy time to go.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Matinee",
+      "Tickets"
+     ],
+     "url": "https://thelongcenter.org/events/pictures-at-an-exhibition/",
+     "linkLabel": "Tickets & times"
     }
    ]
   },
@@ -312,6 +328,21 @@
      ],
      "url": "https://www.thestoryoftexas.com/visit/",
      "linkLabel": "More information"
+    },
+    {
+     "title": "Art with an Expert at the Blanton: Bonnard",
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "when": "Wednesday, Jan 20 · check the Blanton for the time",
+     "place": "Blanton Museum of Art, 200 E Martin Luther King Jr Blvd",
+     "blurb": "George Shackelford of the Kimbell Art Museum talks about how the painter Pierre Bonnard found inspiration in the gardens, rooms and people around him, a seated hour for art lovers.",
+     "chips": [
+      "Indoors",
+      "Seated talk",
+      "Register first"
+     ],
+     "url": "https://blantonmuseum.org/",
+     "linkLabel": "More information"
     }
    ]
   },
@@ -321,21 +352,6 @@
    "icon": "tower",
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
-    {
-     "title": "Glenn Miller Orchestra: In the Christmas Mood",
-     "start": "2026-12-20",
-     "end": "2026-12-20",
-     "when": "Sunday, Dec 20 · 3 pm",
-     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
-     "blurb": "Over 18 musicians and singers play big-band holiday favorites like White Christmas and Jingle Bells, an easy Sunday afternoon outing.",
-     "chips": [
-      "Concert",
-      "Seated",
-      "Tickets from $97"
-     ],
-     "url": "https://calendar.utexas.edu/event/glenn-miller-orchestra-in-the-christmas-mood",
-     "linkLabel": "Tickets & times"
-    },
     {
      "title": "The Muppet Christmas Carol in Concert",
      "start": "2026-12-22",
@@ -412,6 +428,21 @@
      "linkLabel": "More information"
     },
     {
+     "title": "Jaques Melville album release at the Cactus Cafe",
+     "start": "2027-01-14",
+     "end": "2027-01-14",
+     "when": "Thursday, Jan 14 · doors 7 pm, show 7:30 pm",
+     "place": "Cactus Cafe, UT campus",
+     "blurb": "A live evening of music in the Cactus Cafe, the campus's cozy listening room. Check the page for ticket details.",
+     "chips": [
+      "Live music",
+      "Evening",
+      "Indoors"
+     ],
+     "url": "https://universityunions.utexas.edu/get-involved/events-entertainment",
+     "linkLabel": "More information"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -476,6 +507,51 @@
      ],
      "url": "https://www.artfund.org/explore/events/2026/12/29/liminal-time-the-spirits-of-the-12-days-of-christmas-benjamin-stimpson-zoom-6aeb199195e7b",
      "linkLabel": "Details"
+    },
+    {
+     "title": "In Search of Amelia Earhart: The Findings at Nikumaroro",
+     "start": "2027-01-06",
+     "end": "2027-01-06",
+     "when": "Wednesday, Jan 6 · 3 pm Central (4 pm Eastern)",
+     "place": "Online, from Road Scholar",
+     "blurb": "A free one-hour lecture with questions afterward on what the 2026 expedition found in the search for Earhart's plane.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.roadscholar.org/collections/online-lectures/free/",
+     "linkLabel": "Sign up"
+    },
+    {
+     "title": "Van Gogh's Road to Arles: A Life Retraced",
+     "start": "2027-01-11",
+     "end": "2027-01-11",
+     "when": "Monday, Jan 11 · 11 am Central (noon Eastern)",
+     "place": "Online, from Road Scholar",
+     "blurb": "A free one-hour lecture and Q&A following Van Gogh's journey to the south of France, a treat for art lovers.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.roadscholar.org/collections/online-lectures/free/",
+     "linkLabel": "Sign up"
+    },
+    {
+     "title": "Metropolitan Museum of Art: From Vermeer to Van Gogh",
+     "start": "2027-01-20",
+     "end": "2027-01-20",
+     "when": "Wednesday, Jan 20 · 2 pm Central (3 pm Eastern)",
+     "place": "Online (Zoom), from World Virtual Tours",
+     "blurb": "A live guided virtual tour through the Met's great paintings, with closed captions and time for your questions. Free; reserve a seat first.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/",
+     "linkLabel": "Reserve a seat"
     },
     {
      "title": "Texas Exes Lunchtime Lectures",
@@ -550,7 +626,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Hook 'em! Texas beat Boise State 44-18 and is headed to the Rose Bowl",
+  "headline": "Hook 'em! Texas is headed to the Rose Bowl after beating Boise State 44-18",
   "last": {
    "us": "Texas",
    "usScore": 44,
@@ -560,11 +636,11 @@
   },
   "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
-   "The No. 5 Longhorns (11-3) won their College Football Playoff opener at home yesterday. They led 24-0 at halftime.",
-   "Receiver Ryan Wingo caught seven passes for 105 yards and a program-record three touchdowns in a postseason game. Quarterback Arch Manning threw all three of those touchdown passes to him.",
-   "Running back Derrek Cooper ran for 143 yards and a long touchdown.",
-   "Next up is the Rose Bowl on New Year's Day against No. 4 Wake Forest (12-1), the ACC champion. Texas has played them only once before, winning in 1973."
+   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. After the game, the players celebrated on the field with long-stem red roses, and quarterback Arch Manning held one in his teeth.",
+   "The Rose Bowl is a happy place for Texas. The Longhorns won their last national title there about twenty years ago. Coach Steve Sarkisian said they don't call it the 'Granddaddy of Them All' for nothing.",
+   "Wake Forest (12-1) is the ACC champion and is playing in its first College Football Playoff. It had a bye in the first round, and its offense is the highest-scoring in the country, at about 42 points a game.",
+   "Texas has one of the best defenses in the country, with three All-Americans: Colin Simmons, Rasheem Biles and Jelanie McDonald. Texas is a 3.5-point favorite."
   ],
-  "url": "https://texaslonghorns.com/news/2026/12/19/no-5-8-5-football-defeats-no-21-23-nr-boise-state-44-18-in-college-football-playoff-opening-round"
+  "url": "https://www.foxsports.com/articles/cfb/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns"
  }
 }
