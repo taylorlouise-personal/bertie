@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-22",
+ "updated": "2026-12-23",
  "weather": {
   "condition": "rain",
   "summary": "Rainy",
-  "high": 70,
-  "low": 60,
-  "sunrise": "7:23",
-  "sunset": "17:35",
+  "high": 62,
+  "low": 37,
+  "sunrise": "7:24",
+  "sunset": "17:36",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Ballet Austin's The Nutcracker, with live music from the Austin Symphony Orchestra, is in its final days at the Long Center. The last performance is Wednesday, December 23.",
+   "text": "A cold front blew through overnight, so today stays chilly, with highs in the upper 50s and gusty winds. Christmas morning could bring a freeze, then it warms to the low 60s in the afternoon, so keep a warm blanket handy.",
+   "url": "https://www.fox7austin.com/weather/austin-weather-severe-storms-could-disrupt-christmas-travel-ahead-arctic-blast",
+   "label": "FOX 7 Austin"
+  },
+  {
+   "text": "City of Austin offices will be closed Thursday, December 24, and Friday, December 25. City parks and cemeteries will stay open, and Barton Springs Pool will be open Christmas Eve from 5 a.m. to 6 p.m.",
+   "url": "https://www.austintexas.gov/communications/news/city-austin-closures-christmas-2026-and-new-years-2027",
+   "label": "City of Austin"
+  },
+  {
+   "text": "Ballet Austin's The Nutcracker, with live music from the Austin Symphony Orchestra, has its last performance today, Wednesday, December 23, at the Long Center.",
    "url": "https://www.kxan.com/central-texas/central-texas-holiday-events-2026/",
    "label": "KXAN"
   },
   {
-   "text": "Zach Theatre's musical version of A Christmas Carol is playing at the Topfer Theater through December 27. It would make a cozy holiday outing.",
-   "url": "https://cbsaustin.com/news/local/weekend-check-dec-18-20-holiday-lights-live-shows-and-last-minute-gifts-around-austin",
-   "label": "CBS Austin"
-  },
-  {
-   "text": "The Blue Genie Art Bazaar, a longtime Austin holiday favorite, runs through December 24. It's a nice way to find gifts made by local artists.",
-   "url": "https://www.austintexas.org/events/december-and-january/",
-   "label": "Visit Austin"
-  },
-  {
-   "text": "The city wants to make it easier for local artists and community groups to use Austin's public arts spaces, like the Dougherty Arts Center, which offers low-cost and free theater programs.",
-   "url": "https://www.kut.org/life-arts/2026-12-21/austin-tx-creative-reset-public-arts-cultural-facilities-acme",
-   "label": "KUT"
+   "text": "The Bee Cave Arts Foundation Holiday Market opens today and runs through January 7. It's free to visit.",
+   "url": "https://austinot.com/austin-picks-december-21-to-december-24-2026",
+   "label": "Austin Ot"
   }
  ],
  "sections": [
@@ -353,21 +353,6 @@
    "subtitle": "Open to the public on the Forty Acres",
    "items": [
     {
-     "title": "The Muppet Christmas Carol in Concert",
-     "start": "2026-12-22",
-     "end": "2026-12-22",
-     "when": "Tuesday, Dec 22 · 7 pm",
-     "place": "Bass Concert Hall, 2350 Robert Dedman Dr, UT campus",
-     "blurb": "The Central Texas Philharmonic plays the score live while the Muppets' Dickens film shows on the big screen.",
-     "chips": [
-      "Seated",
-      "Indoors",
-      "Tickets from $35"
-     ],
-     "url": "https://texasperformingarts.org/event/muppet-christmas-carol-2026-bass-concert-hall-austin-texas/",
-     "linkLabel": "Tickets"
-    },
-    {
      "title": "Borderlands / La Frontera at 40: the Gloria Anzaldúa exhibit",
      "start": "2026-12-01",
      "end": "2027-05-31",
@@ -464,21 +449,6 @@
    "icon": "screen",
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
-    {
-     "title": "Genghis Khan: From Steppe Horseman to World Emperor",
-     "start": "2026-12-22",
-     "end": "2026-12-22",
-     "when": "Tuesday, Dec 22 · 2 pm Central (3 pm Eastern)",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "A live talk on how a leader from the Mongolian steppe built the largest land empire in history, with closed captions and time for your questions.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
     {
      "title": "Live Virtual Tour of Quito, Ecuador",
      "start": "2026-12-27",
@@ -626,7 +596,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Hook 'em! Texas is headed to the Rose Bowl after beating Boise State 44-18",
+  "headline": "Hook 'em! Texas is headed to the Rose Bowl on New Year's Day",
   "last": {
    "us": "Texas",
    "usScore": 44,
@@ -634,12 +604,13 @@
    "themScore": 18,
    "date": "Saturday, Dec 19"
   },
-  "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
+  "next": "Friday, Jan 1 vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California (kickoff time and TV channel still to be confirmed)",
   "lines": [
-   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. After the game, the players celebrated on the field with long-stem red roses, and quarterback Arch Manning held one in his teeth.",
+   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. Quarterback Arch Manning held a rose in his teeth after the game.",
    "The Rose Bowl is a happy place for Texas, which won its last national title there about twenty years ago. Coach Steve Sarkisian said, \"The Rose Bowl is a special place.\"",
-   "Wake Forest (12-1) is the ACC champion and is playing in its first College Football Playoff. It had a bye in the first round and comes in on a 10-game win streak.",
-   "Texas has one of the best defenses in the country, with three All-Americans: Colin Simmons, Rasheem Biles and Jelanie McDonald. Texas is a 3.5-point favorite, and a win would send the Longhorns to the semifinals for the third season in a row."
+   "Wake Forest (12-1) won the ACC and is playing in its first College Football Playoff. It lost its head coach to Michigan, so an interim coach, Justin Kramer, will lead the team.",
+   "Texas has one of the best defenses in the country, with three All-Americans: Colin Simmons, Rasheem Biles and Jelanie McDonald. Texas is a 3.5-point favorite.",
+   "Bonus: the No. 2 Longhorns men's basketball team is 13-0 after beating Prairie View A&M 117-55 on Monday. That's their best start in years, and their next game is Tuesday, Dec 29."
   ],
   "url": "https://www.ksat.com/sports/2026/12/20/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns/"
  }
