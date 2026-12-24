@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "weather": {
-  "condition": "rain",
-  "summary": "Rainy",
-  "high": 62,
-  "low": 37,
+  "condition": "cloudy",
+  "summary": "Partly cloudy",
+  "high": 55,
+  "low": 31,
   "sunrise": "7:24",
   "sunset": "17:36",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "A cold front blew through overnight, so today stays chilly, with highs in the upper 50s and gusty winds. Christmas morning could bring a freeze, then it warms to the low 60s in the afternoon, so keep a warm blanket handy.",
-   "url": "https://www.fox7austin.com/weather/austin-weather-severe-storms-could-disrupt-christmas-travel-ahead-arctic-blast",
-   "label": "FOX 7 Austin"
+   "text": "Austin woke up to a freeze this morning, with temperatures near 30. The day turns mostly sunny with highs in the mid-50s and lighter wind, so a cozy sweater is a good idea.",
+   "url": "https://www.kxan.com/weather/forecast/austin-could-reach-its-first-freeze-tonight/",
+   "label": "KXAN"
   },
   {
-   "text": "City of Austin offices will be closed Thursday, December 24, and Friday, December 25. City parks and cemeteries will stay open, and Barton Springs Pool will be open Christmas Eve from 5 a.m. to 6 p.m.",
+   "text": "City of Austin offices are closed today, December 24, and tomorrow, December 25. City parks and cemeteries stay open, and Barton Springs Pool is open today from 5 a.m. to 6 p.m.",
    "url": "https://www.austintexas.gov/communications/news/city-austin-closures-christmas-2026-and-new-years-2027",
    "label": "City of Austin"
   },
   {
-   "text": "Ballet Austin's The Nutcracker, with live music from the Austin Symphony Orchestra, has its last performance today, Wednesday, December 23, at the Long Center.",
-   "url": "https://www.kxan.com/central-texas/central-texas-holiday-events-2026/",
-   "label": "KXAN"
+   "text": "Several free candlelight services are happening around town this evening, including Hope Chapel at 5 p.m. Some places are also open today, such as the Austin Zoo from 9 a.m. to 3 p.m. and the Museum of Illusions from 10 a.m. to 5 p.m.",
+   "url": "https://austinot.com/christmas-eve-in-austin",
+   "label": "Austin Ot"
   },
   {
-   "text": "The Bee Cave Arts Foundation Holiday Market opens today and runs through January 7. It's free to visit.",
-   "url": "https://austinot.com/austin-picks-december-21-to-december-24-2026",
-   "label": "Austin Ot"
+   "text": "Christmas Day looks sunny, with a high near 62 or 63 and a breeze from the south. After a chilly morning, the afternoon should be pleasant.",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-97.7325",
+   "label": "National Weather Service"
   }
  ],
  "sections": [
@@ -150,20 +150,6 @@
      "linkLabel": "Tickets & times"
     },
     {
-     "title": "The Nutcracker",
-     "start": "2026-12-04",
-     "end": "2026-12-23",
-     "when": "Dec 4 to 23 · 2 pm matinees most weekends",
-     "place": "Ballet Austin at the Long Center, Dell Hall",
-     "blurb": "Ballet Austin's 64th Nutcracker, with the Austin Symphony Orchestra playing the score live.",
-     "chips": [
-      "Seated",
-      "Indoors"
-     ],
-     "url": "https://balletaustin.org/performances/the-nutcracker/",
-     "linkLabel": "Tickets & times"
-    },
-    {
      "title": "The Lion, the Witch and the Wardrobe",
      "start": "2026-12-08",
      "end": "2027-01-24",
@@ -207,6 +193,36 @@
       "Tickets"
      ],
      "url": "https://thelongcenter.org/events/pictures-at-an-exhibition/",
+     "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "An Evening with Temple Grandin",
+     "start": "2027-01-26",
+     "end": "2027-01-26",
+     "when": "Tuesday, Jan 26 · doors 6 pm, talk at 7 pm",
+     "place": "AISD Performing Arts Center, 1500 Barbara Jordan Blvd (presented by the Paramount Theatre)",
+     "blurb": "Temple Grandin sits down for an evening of conversation with Duncan Strauss, a little further ahead but worth planning for. Note it is held at the AISD Performing Arts Center, not downtown.",
+     "chips": [
+      "Conversation",
+      "Seated",
+      "Indoors"
+     ],
+     "url": "https://tickets.austintheatre.org/14028",
+     "linkLabel": "Tickets & details"
+    },
+    {
+     "title": "Peter Pan Goes Wrong",
+     "start": "2027-01-27",
+     "end": "2027-02-28",
+     "when": "Opens Jan 27 and runs to Feb 28 · check ZACH for show times",
+     "place": "The Topfer at ZACH Theatre, 202 S Lamar Blvd",
+     "blurb": "A side-splitting comedy about a trip to Neverland where the flying, the sets and the actors all go wildly off course. Good for a laugh in the new year.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Comedy"
+     ],
+     "url": "https://www.zachtheater.org/tickets/shows/",
      "linkLabel": "Tickets & times"
     }
    ]
@@ -343,6 +359,36 @@
      ],
      "url": "https://blantonmuseum.org/",
      "linkLabel": "More information"
+    },
+    {
+     "title": "Free Admission Day at the LBJ Library",
+     "start": "2027-01-18",
+     "end": "2027-01-18",
+     "when": "Monday, Jan 18 (Martin Luther King Jr. Day) · open 9 am to 5 pm, last visitor admitted at 4 pm",
+     "place": "LBJ Presidential Library, 2313 Red River St",
+     "blurb": "The library opens its doors free of charge for the day, a gentle indoor visit with free visitor parking in lot #38.",
+     "chips": [
+      "Free",
+      "Indoors",
+      "Free parking"
+     ],
+     "url": "https://www.lbjlibrary.org/visit",
+     "linkLabel": "More information"
+    },
+    {
+     "title": "David Everett: Drawn to Carve, a short exhibition tour",
+     "start": "2027-01-01",
+     "end": "2027-01-22",
+     "when": "Fridays Jan 1, 8, 15 and 22 · 11 to 11:30 am",
+     "place": "UMLAUF Sculpture Garden + Museum, 605 Azie Morton Rd",
+     "blurb": "A staff-led half hour through the current sculpture exhibition, held fully indoors with no reservation needed.",
+     "chips": [
+      "Indoors",
+      "No RSVP",
+      "Included with admission"
+     ],
+     "url": "https://www.umlaufsculpture.org/programs",
+     "linkLabel": "More information"
     }
    ]
   },
@@ -428,6 +474,36 @@
      "linkLabel": "More information"
     },
     {
+     "title": "Faculty Recital: flute, viola and harp",
+     "start": "2027-01-24",
+     "end": "2027-01-24",
+     "when": "Sunday, Jan 24 · 3 pm",
+     "place": "Bates Recital Hall, Music Building, 2406 Robert Dedman Dr, UT campus",
+     "blurb": "Butler School of Music faculty play a program that includes Ravel's Sonatine en trio, a pleasant Sunday-afternoon concert.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets $10–20"
+     ],
+     "url": "https://calendar.utexas.edu/department/butler-school-of-music",
+     "linkLabel": "Tickets & details"
+    },
+    {
+     "title": "Miró Quartet with harp and double bass",
+     "start": "2027-01-29",
+     "end": "2027-01-29",
+     "when": "Friday, Jan 29 · 7:30 pm",
+     "place": "Bates Recital Hall, UT campus",
+     "blurb": "The Miró Quartet plays Beethoven's String Quartet No. 16 and Schubert's beloved Trout Quintet, a little further ahead but worth planning for.",
+     "chips": [
+      "Concert",
+      "Seated",
+      "Tickets $10–20"
+     ],
+     "url": "https://music.utexas.edu/events/6127-miro-quartet",
+     "linkLabel": "Tickets & details"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -485,6 +561,21 @@
      "when": "Wednesday, Jan 6 · 3 pm Central (4 pm Eastern)",
      "place": "Online, from Road Scholar",
      "blurb": "A free one-hour lecture with questions afterward on what the 2026 expedition found in the search for Earhart's plane.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.roadscholar.org/collections/online-lectures/free/",
+     "linkLabel": "Sign up"
+    },
+    {
+     "title": "Age Well: This Year Will Be Different",
+     "start": "2027-01-07",
+     "end": "2027-01-07",
+     "when": "Thursday, Jan 7 · 1 pm Central (2 pm Eastern)",
+     "place": "Online, from Road Scholar",
+     "blurb": "A free one-hour lecture with questions afterward on setting gentle goals for the new year and sticking with them.",
      "chips": [
       "Watch from home",
       "Free",
@@ -596,7 +687,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Hook 'em! Texas is headed to the Rose Bowl on New Year's Day",
+  "headline": "Hook 'em! Texas plays in the Rose Bowl on New Year's Day",
   "last": {
    "us": "Texas",
    "usScore": 44,
@@ -604,14 +695,13 @@
    "themScore": 18,
    "date": "Saturday, Dec 19"
   },
-  "next": "Friday, Jan 1 vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California (kickoff time and TV channel still to be confirmed)",
+  "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
-   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. Quarterback Arch Manning held a rose in his teeth after the game.",
-   "The Rose Bowl is a happy place for Texas, which won its last national title there about twenty years ago. Coach Steve Sarkisian said, \"The Rose Bowl is a special place.\"",
-   "Wake Forest (12-1) won the ACC and is playing in its first College Football Playoff. It lost its head coach to Michigan, so an interim coach, Justin Kramer, will lead the team.",
-   "Texas has one of the best defenses in the country, with three All-Americans: Colin Simmons, Rasheem Biles and Jelanie McDonald. Texas is a 3.5-point favorite.",
-   "Bonus: the No. 2 Longhorns men's basketball team is 13-0 after beating Prairie View A&M 117-55 on Monday. That's their best start in years, and their next game is Tuesday, Dec 29."
+   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. The players were handed roses after the game at home in Austin.",
+   "The Rose Bowl is a lucky place for Texas. The Longhorns beat USC 41-38 there to win the national title after the 2005 season.",
+   "Wake Forest (12-1) won the ACC. It lost head coach Jake Dickert to Michigan, so interim coach Justin Kramer will lead the team. Texas is about a 3-point favorite.",
+   "Bonus: the No. 2 Longhorns men's basketball team is 13-0. Their next game is Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
   ],
-  "url": "https://www.ksat.com/sports/2026/12/20/rose-bowl-matchup-with-wake-forest-a-return-to-site-of-historic-win-for-the-texas-longhorns/"
+  "url": "https://sports.yahoo.com/college-football/articles/much-does-cost-watch-texas-120000968.html"
  }
 }
