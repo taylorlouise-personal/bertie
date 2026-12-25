@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-24",
+ "updated": "2026-12-25",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Partly cloudy",
-  "high": 55,
-  "low": 31,
-  "sunrise": "7:24",
-  "sunset": "17:36",
+  "condition": "sunny",
+  "summary": "Sunny and mild",
+  "high": 61,
+  "low": 27,
+  "sunrise": "7:25",
+  "sunset": "17:37",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Austin woke up to a freeze this morning, with temperatures near 30. The day turns mostly sunny with highs in the mid-50s and lighter wind, so a cozy sweater is a good idea.",
-   "url": "https://www.kxan.com/weather/forecast/austin-could-reach-its-first-freeze-tonight/",
-   "label": "KXAN"
-  },
-  {
-   "text": "City of Austin offices are closed today, December 24, and tomorrow, December 25. City parks and cemeteries stay open, and Barton Springs Pool is open today from 5 a.m. to 6 p.m.",
-   "url": "https://www.austintexas.gov/communications/news/city-austin-closures-christmas-2026-and-new-years-2027",
-   "label": "City of Austin"
-  },
-  {
-   "text": "Several free candlelight services are happening around town this evening, including Hope Chapel at 5 p.m. Some places are also open today, such as the Austin Zoo from 9 a.m. to 3 p.m. and the Museum of Illusions from 10 a.m. to 5 p.m.",
-   "url": "https://austinot.com/christmas-eve-in-austin",
-   "label": "Austin Ot"
-  },
-  {
-   "text": "Christmas Day looks sunny, with a high near 62 or 63 and a breeze from the south. After a chilly morning, the afternoon should be pleasant.",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2835&lon=-97.7325",
+   "text": "Christmas Day in Austin looks sunny, with a high near 61. The wind will be from the south at 10 to 15 mph in the morning, with some gusts up to 25 mph, so a warm wrap is a good idea.",
+   "url": "https://forecast.weather.gov/MapClick.php?lat=30.26759000000004&lon=-97.74298999999996",
    "label": "National Weather Service"
+  },
+  {
+   "text": "The weekend should stay dry, with mornings in the 30s and 40s. Saturday should be the warmest day, with afternoon highs in the 60s and 70s under plenty of sunshine.",
+   "url": "https://www.yahoo.com/news/weather-news/articles/freezing-weather-christmas-eve-austin-070500215.html",
+   "label": "Yahoo News"
+  },
+  {
+   "text": "If you'd like some Christmas sparkle tonight, the Zilker Holiday Tree, Longhorn Lights and Mozart's Festival of Lights are all on the list for Christmas Day. Peppermint in the Park at Circuit of the Americas is open from 5 to 10 p.m. with lights, Santa visits and a Christmas market.",
+   "url": "https://onestowatch.com/live/austin-christmas-weekend-events/",
+   "label": "Ones To Watch"
+  },
+  {
+   "text": "Some Austin restaurants are serving Christmas dinner today. The Four Seasons Hotel has a brunch buffet from 10 a.m. to 6 p.m., and Alamo Drafthouse is open at all five of its Austin locations if the family would like dinner and a movie.",
+   "url": "https://austinot.com/restaurants-open-today-christmas-day-in-austin-12-25-2026",
+   "label": "Austin Ot"
   }
  ],
  "sections": [
@@ -697,11 +697,11 @@
   },
   "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
-   "The No. 5 Longhorns (11-3) beat No. 12 Boise State 44-18 in the first round of the College Football Playoff. The players were handed roses after the game at home in Austin.",
-   "The Rose Bowl is a lucky place for Texas. The Longhorns beat USC 41-38 there to win the national title after the 2005 season.",
-   "Wake Forest (12-1) won the ACC. It lost head coach Jake Dickert to Michigan, so interim coach Justin Kramer will lead the team. Texas is about a 3-point favorite.",
-   "Bonus: the No. 2 Longhorns men's basketball team is 13-0. Their next game is Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
+   "The No. 5 seed Longhorns beat Boise State 44-18 in the first round of the College Football Playoff. Now they head west to the Rose Bowl in Pasadena for the quarterfinal.",
+   "The Rose Bowl is a lucky place for Texas. The Longhorns beat USC 41-38 there to win their last national title, two decades ago.",
+   "Wake Forest (12-1) will be led by interim coach Justin Kramer, because head coach Jake Dickert left for Michigan. Texas opened as about a 3.5-point favorite.",
+   "Bonus: the No. 2 Longhorns men's basketball team is still undefeated after a 117-55 win over Prairie View A&M on Monday. They play East Texas A&M on Tuesday, Dec 29 at 7 p.m. Central at the Moody Center, on SEC Network+."
   ],
-  "url": "https://sports.yahoo.com/college-football/articles/much-does-cost-watch-texas-120000968.html"
+  "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/"
  }
 }
