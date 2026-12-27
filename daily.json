@@ -1,34 +1,34 @@
 {
- "updated": "2026-12-26",
+ "updated": "2026-12-27",
  "weather": {
-  "condition": "sunny",
-  "summary": "Sunny and mild",
-  "high": 74,
-  "low": 40,
-  "sunrise": "7:25",
-  "sunset": "17:37",
+  "condition": "cloudy",
+  "summary": "Cloudy",
+  "high": 63,
+  "low": 44,
+  "sunrise": "7:26",
+  "sunset": "17:38",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today looks mostly sunny and not as cool as earlier this week, with a high in the mid 70s. The southwest wind could gust up to 30 mph, and tonight will be clear and chilly, with a low around 40.",
-   "url": "https://www.weatherbug.com/weather-forecast/10-day-weather/austin-tx-78703",
-   "label": "WeatherBug"
+   "text": "Today is sunny, with highs in the upper 50s and low 60s and a light breeze that dies down during the day. Tonight will be below freezing for most of the area, and the chilly mornings continue early this week before a warm-up arrives to end 2026.",
+   "url": "https://www.kxan.com/weather/forecast/cooler-behind-front-freezing-mornings-this-week/",
+   "label": "KXAN"
   },
   {
-   "text": "Tomorrow, Sunday, admission to the Mexic-Arte Museum is free from noon to 5 p.m. The Blanton Museum of Art is open again after its Christmas closing, and ZACH Theatre has the last day of its holiday shows.",
-   "url": "https://onestowatch.com/live/austin-christmas-weekend-events/",
-   "label": "Ones To Watch"
+   "text": "Austin's New Year celebration at Auditorium Shores is on Thursday, December 31. It has live music, local food vendors and midnight fireworks.",
+   "url": "https://austinot.com/austin-picks-december-28-to-december-31-2026",
+   "label": "Austin on the Cheap"
   },
   {
-   "text": "Peppermint in the Park at COTALAND, with its holiday lights and displays, is open through January 3. The Four Seasons Hotel Austin's Ice Rodeo skating rink is open through January 3, 2027.",
-   "url": "https://www.aol.com/articles/top-7-things-austin-christmas-000002000.html",
-   "label": "AOL"
+   "text": "Peppermint in the Park at COTALAND, at Circuit of the Americas, runs from December 25 through January 3. It has twinkling lights, rides and holiday entertainment.",
+   "url": "https://brittanysellssa.com/blog/austin-christmas-weekend-and-new-years-eve-fun-2026-12-25",
+   "label": "Brittany Sells SA"
   },
   {
-   "text": "The Texas Science & Natural History Museum on the UT campus is free this Sunday, and no tickets are needed. It's a nice, easy outing for the family.",
-   "url": "https://communityimpact.com/central-austin/business/6-events-in-the-austin-area-to-explore-this-holiday-weekend/",
-   "label": "Community Impact"
+   "text": "Free events in Austin this week include Longhorn Lights at UT Austin and the Bee Cave Art Foundation Holiday Market. It could make a pretty outing for the family.",
+   "url": "https://austinot.com/austin-picks-december-28-to-december-31-2026",
+   "label": "Austin on the Cheap"
   }
  ],
  "sections": [
@@ -50,21 +50,6 @@
       "Free parking"
      ],
      "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
-     "linkLabel": "More information"
-    },
-    {
-     "title": "Free Day at Zilker Botanical Garden",
-     "start": "2026-12-26",
-     "end": "2026-12-26",
-     "when": "Saturday, Dec 26 · 9 am to 5 pm",
-     "place": "Zilker Botanical Garden, 2220 Barton Springs Rd",
-     "blurb": "A free day to wander the garden paths at your own pace, a quiet treat after the Christmas rush.",
-     "chips": [
-      "Free",
-      "Outdoors",
-      "Garden"
-     ],
-     "url": "https://www.austintexas.gov/watershed-protection/events/free-day-zilker-botanical-garden-0",
      "linkLabel": "More information"
     },
     {
@@ -698,9 +683,9 @@
   "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
    "The No. 5 seed Longhorns beat Boise State 44-18 in the first round of the College Football Playoff. That makes Texas 11-3 as they head to Pasadena for the quarterfinal.",
-   "This is Texas's first trip back to the Rose Bowl since the 2006 national championship game, so it's a special homecoming.",
-   "Wake Forest is 12-1 and has a Heisman finalist quarterback, Gio Lopez. Their head coach, Jake Dickert, left for Michigan, so interim coach Justin Kramer is in charge.",
-   "Texas is a slim favorite, by about 3 points. Bonus: the No. 2 Longhorns men's basketball team is back on Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
+   "This is Texas's first trip back to the Rose Bowl since 2006. That's where the Longhorns won their last national title, two decades ago.",
+   "Wake Forest is 12-1 and is playing in its first playoff ever. Their head coach, Jake Dickert, left for Michigan, so interim coach Justin Kramer is in charge.",
+   "Texas is a slim favorite, by about 3 points. Bonus: the No. 2 Longhorns men's basketball team plays Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
   ],
   "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/"
  }
