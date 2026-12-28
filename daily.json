@@ -1,29 +1,29 @@
 {
- "updated": "2026-12-27",
+ "updated": "2026-12-28",
  "weather": {
-  "condition": "cloudy",
-  "summary": "Cloudy",
-  "high": 63,
-  "low": 44,
+  "condition": "sunny",
+  "summary": "Sunny and mild",
+  "high": 66,
+  "low": 32,
   "sunrise": "7:26",
-  "sunset": "17:38",
+  "sunset": "17:39",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "Today is sunny, with highs in the upper 50s and low 60s and a light breeze that dies down during the day. Tonight will be below freezing for most of the area, and the chilly mornings continue early this week before a warm-up arrives to end 2026.",
-   "url": "https://www.kxan.com/weather/forecast/cooler-behind-front-freezing-mornings-this-week/",
+   "text": "Today is sunny and dry, with a high around 65 and a light northwest wind. Another freeze comes tonight for areas outside the city, and the weather warms up a bit by Wednesday.",
+   "url": "https://www.kxan.com/weather/forecast/warming-trend-to-finish-2026/",
    "label": "KXAN"
   },
   {
-   "text": "Austin's New Year celebration at Auditorium Shores is on Thursday, December 31. It has live music, local food vendors and midnight fireworks.",
-   "url": "https://austinot.com/austin-picks-december-28-to-december-31-2026",
-   "label": "Austin on the Cheap"
+   "text": "Austin's New Year celebration at Auditorium Shores is on Thursday, December 31. It has free admission, live music, food trucks and midnight fireworks, and Austin native Shakey Graves is the headliner.",
+   "url": "https://www.modernluxury.com/new-years-eve-austin/",
+   "label": "Modern Luxury"
   },
   {
-   "text": "Peppermint in the Park at COTALAND, at Circuit of the Americas, runs from December 25 through January 3. It has twinkling lights, rides and holiday entertainment.",
-   "url": "https://brittanysellssa.com/blog/austin-christmas-weekend-and-new-years-eve-fun-2026-12-25",
-   "label": "Brittany Sells SA"
+   "text": "Peppermint in the Park at Circuit of the Americas runs from December 25 through January 3. It has twinkling lights, rides and holiday entertainment, and on New Year's Eve it is open from 5 to 10 p.m.",
+   "url": "https://theaustinnewsletter.com/guides/new-years-eve-in-austin",
+   "label": "The Austin Newsletter"
   },
   {
    "text": "Free events in Austin this week include Longhorn Lights at UT Austin and the Bee Cave Art Foundation Holiday Market. It could make a pretty outing for the family.",
@@ -97,6 +97,21 @@
      ],
      "url": "https://mozartscoffee.com/pages/annual-christmas-light-show",
      "linkLabel": "More information"
+    },
+    {
+     "title": "Classic movie: An American in Paris",
+     "start": "2026-12-29",
+     "end": "2026-12-29",
+     "when": "Tuesday, Dec 29 · 2:30 pm",
+     "place": "Austin Film Society Cinema",
+     "blurb": "A cozy afternoon at the movies with a classic film, seated indoors and easy to enjoy. Check the Austin Film Society page for tickets and for other classics this week.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Afternoon"
+     ],
+     "url": "https://www.austinfilm.org/calendar/",
+     "linkLabel": "Showtimes"
     }
    ]
   },
@@ -106,34 +121,6 @@
    "icon": "mask",
    "subtitle": "Plays, ballet and opera",
    "items": [
-    {
-     "title": "A Christmas Carol",
-     "start": "2026-11-18",
-     "end": "2026-12-27",
-     "when": "Through Dec 27 · Fri Nov 27 at 2 and 7 pm; Sat Nov 28 at 2 and 7 pm; Sun Nov 29 at 2 pm",
-     "place": "The Topfer at ZACH Theatre, 202 S Lamar Blvd",
-     "blurb": "ZACH's lively musical take on the Dickens classic, with pop music and plenty of joy. Afternoon shows are an easy outing.",
-     "chips": [
-      "Seated",
-      "Indoors"
-     ],
-     "url": "https://www.zachtheater.org/tickets/pdps/a-christmas-carol/",
-     "linkLabel": "Tickets & times"
-    },
-    {
-     "title": "A Charlie Brown Christmas",
-     "start": "2026-11-06",
-     "end": "2026-12-27",
-     "when": "Through Dec 27 · Fri Nov 27 at 2 and 7 pm; Sat and Sun Nov 28–29 at 11 am and 2 pm",
-     "place": "The Kleberg at ZACH Theatre, 1421 W Riverside Dr",
-     "blurb": "The Peanuts gang's holiday favorite, live on stage. A gentle show for the whole family.",
-     "chips": [
-      "Seated",
-      "Indoors"
-     ],
-     "url": "https://www.zachtheater.org/tickets/shows/",
-     "linkLabel": "Tickets & times"
-    },
     {
      "title": "The Lion, the Witch and the Wardrobe",
      "start": "2026-12-08",
@@ -208,6 +195,36 @@
       "Comedy"
      ],
      "url": "https://www.zachtheater.org/tickets/shows/",
+     "linkLabel": "Tickets & times"
+    },
+    {
+     "title": "Sam Baker, songwriter",
+     "start": "2027-01-22",
+     "end": "2027-01-22",
+     "when": "Friday, Jan 22 · doors 7 pm, show 8 pm",
+     "place": "The State Theatre, 719 Congress Ave",
+     "blurb": "A West Texas songwriter whose sparse, unhurried songs are full of the quiet stories of everyday people, a good fit for anyone who loves a well-turned line.",
+     "chips": [
+      "Evening",
+      "Indoors",
+      "Songs & stories"
+     ],
+     "url": "https://tickets.austintheatre.org/14269",
+     "linkLabel": "Tickets & details"
+    },
+    {
+     "title": "Austin Opera: Fellow Travelers",
+     "start": "2027-02-06",
+     "end": "2027-02-07",
+     "when": "Sat Feb 6 and Sun Feb 7 · check Austin Opera for show times",
+     "place": "The Long Center, 701 W Riverside Dr",
+     "blurb": "The Texas premiere of Gregory Spears's opera comes to Austin, a little further ahead but worth marking on the calendar.",
+     "chips": [
+      "Seated",
+      "Indoors",
+      "Tickets"
+     ],
+     "url": "https://austinopera.org/",
      "linkLabel": "Tickets & times"
     }
    ]
@@ -489,6 +506,21 @@
      "linkLabel": "Tickets & details"
     },
     {
+     "title": "Terrence McNally Festival",
+     "start": "2027-01-29",
+     "end": "2027-01-31",
+     "when": "Fri Jan 29 to Sun Jan 31 · check the Texas Performing Arts page for the schedule",
+     "place": "McCullough Theatre, 2375 Robert Dedman Dr, UT campus",
+     "blurb": "Five new plays are read on stage by talented actors from Austin and beyond, honoring the late Tony-winning playwright. A little further ahead but a treat for theater lovers.",
+     "chips": [
+      "Play readings",
+      "Indoors",
+      "Check ticket details"
+     ],
+     "url": "https://texasperformingarts.org/event/terrence-mcnally-festival-2027-austin-texas/",
+     "linkLabel": "Details"
+    },
+    {
      "title": "Browse every UT event",
      "start": "2026-11-26",
      "end": "2027-12-31",
@@ -511,21 +543,6 @@
    "subtitle": "Live online talks and tours to watch at home",
    "items": [
     {
-     "title": "Live Virtual Tour of Quito, Ecuador",
-     "start": "2026-12-27",
-     "end": "2026-12-27",
-     "when": "Sunday, Dec 27 · noon to 1 pm Central (1 pm Eastern)",
-     "place": "Online (Zoom), from World Virtual Tours",
-     "blurb": "Travel from your armchair on a live guided tour of Ecuador's capital, with a friendly guide. Free; reserve a seat first.",
-     "chips": [
-      "Watch from home",
-      "Free",
-      "Live online"
-     ],
-     "url": "https://www.worldvirtualtours.online/",
-     "linkLabel": "Reserve a seat"
-    },
-    {
      "title": "The Spirits of the 12 Days of Christmas",
      "start": "2026-12-29",
      "end": "2026-12-29",
@@ -538,6 +555,21 @@
      ],
      "url": "https://www.artfund.org/explore/events/2026/12/29/liminal-time-the-spirits-of-the-12-days-of-christmas-benjamin-stimpson-zoom-6aeb199195e7b",
      "linkLabel": "Details"
+    },
+    {
+     "title": "The Odyssey: From Homer to Christopher Nolan",
+     "start": "2027-01-05",
+     "end": "2027-01-05",
+     "when": "Tuesday, Jan 5 · 2 pm Central (3 pm Eastern)",
+     "place": "Online (live stream), from World Virtual Tours",
+     "blurb": "A free one-hour live tour of the ancient art and places behind Homer's great adventure story, with closed captions and time for your questions.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Live online"
+     ],
+     "url": "https://www.worldvirtualtours.online/events/",
+     "linkLabel": "Reserve a seat"
     },
     {
      "title": "In Search of Amelia Earhart: The Findings at Nikumaroro",
@@ -585,6 +617,21 @@
      "linkLabel": "Sign up"
     },
     {
+     "title": "Virtual Lecture: Suzanne Jackson, from the Museum of Fine Arts, Boston",
+     "start": "2027-01-13",
+     "end": "2027-01-13",
+     "when": "Wednesday, Jan 13 · 5:30 pm Central (6:30 pm Eastern)",
+     "place": "Online (Zoom), from the Museum of Fine Arts, Boston",
+     "blurb": "A curator explores the career of painter Suzanne Jackson, with a first-ever retrospective of her work as the heart of the talk. Tickets are free for members and $15 for others; reserve first to get your Zoom link.",
+     "chips": [
+      "Watch from home",
+      "Live online",
+      "$15 nonmembers"
+     ],
+     "url": "https://www.mfa.org/event/virtual-member-lecture-suzanne-jackson",
+     "linkLabel": "Reserve a seat"
+    },
+    {
      "title": "Metropolitan Museum of Art: From Vermeer to Van Gogh",
      "start": "2027-01-20",
      "end": "2027-01-20",
@@ -598,6 +645,21 @@
      ],
      "url": "https://www.worldvirtualtours.online/",
      "linkLabel": "Reserve a seat"
+    },
+    {
+     "title": "Sleep Tight: Beds and Sleep in New England (Historic Deerfield winter lectures)",
+     "start": "2027-01-24",
+     "end": "2027-03-21",
+     "when": "Series begins Sunday, Jan 24 · 1 pm Central (2 pm Eastern) · runs to Mar 21",
+     "place": "Online (Zoom), from Historic Deerfield",
+     "blurb": "A free three-part lecture series for general audiences on how early Americans thought about beds and sleep. Register first to get your Zoom link.",
+     "chips": [
+      "Watch from home",
+      "Free",
+      "Register first"
+     ],
+     "url": "https://www.historic-deerfield.org/events/",
+     "linkLabel": "Register"
     },
     {
      "title": "Texas Exes Lunchtime Lectures",
@@ -683,9 +745,9 @@
   "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
    "The No. 5 seed Longhorns beat Boise State 44-18 in the first round of the College Football Playoff. That makes Texas 11-3 as they head to Pasadena for the quarterfinal.",
-   "This is Texas's first trip back to the Rose Bowl since 2006. That's where the Longhorns won their last national title, two decades ago.",
+   "The Rose Bowl is where the Longhorns won their last national title, two decades ago. It will be a trip down memory lane for Texas fans.",
    "Wake Forest is 12-1 and is playing in its first playoff ever. Their head coach, Jake Dickert, left for Michigan, so interim coach Justin Kramer is in charge.",
-   "Texas is a slim favorite, by about 3 points. Bonus: the No. 2 Longhorns men's basketball team plays Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
+   "Texas is a slim favorite, by about 3 points. Bonus: the No. 2 Longhorns men's basketball team is 13-0 and plays Tuesday, Dec 29 at 7 p.m. Central against East Texas A&M at the Moody Center, on SEC Network+."
   ],
   "url": "https://www.cbssports.com/college-football/news/texas-wake-forest-rose-bowl-2027-preview-odds-college-football-playoff/"
  }
