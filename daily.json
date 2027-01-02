@@ -1,34 +1,34 @@
 {
- "updated": "2027-01-01",
+ "updated": "2027-01-02",
  "weather": {
   "condition": "cloudy",
   "summary": "Cloudy",
-  "high": 76,
-  "low": 58,
+  "high": 77,
+  "low": 66,
   "sunrise": "7:27",
-  "sunset": "17:41",
+  "sunset": "17:42",
   "url": "https://forecast.weather.gov/MapClick.php?lat=30.2672&lon=-97.7431"
  },
  "austinToday": [
   {
-   "text": "New Year's Day should be warm, with fog early and then partly sunny skies and a high near 77. Tonight is mild with a low around 64, so a light sweater is plenty.",
-   "url": "https://forecast.weather.gov/MapClick.php?lat=30.267&lon=-97.743",
-   "label": "National Weather Service"
-  },
-  {
-   "text": "Rain chances come back late Saturday night into Sunday, with showers and storms moving through ahead of a cold front. Today is the dry day to enjoy.",
-   "url": "https://www.kxan.com/weather/forecast/2026-ends-with-morning-fog-warm-afternoon-sun/",
-   "label": "KXAN"
-  },
-  {
-   "text": "Austin's free Polar Bear Splash at Barton Springs Pool has its group jump at 10 a.m. today, with a costume contest and free soup at noon. It's fun to watch even if you don't take the plunge.",
-   "url": "https://www.statesman.com/entertainment/things-to-do/article/free-new-years-events-austin-2027-22603250.php",
+   "text": "Today should be partly sunny, breezy and very mild, with a high near 79. The south wind could gust as high as 35 mph this afternoon, so a hat is best left at home.",
+   "url": "https://www.statesman.com/weather/article/austin-weather-new-years-eve-feels-like-spring-22602609.php",
    "label": "Austin American-Statesman"
   },
   {
-   "text": "Today is the last day to see the Zilker Holiday Tree and the 37th Street Lights, and both are free. The Bullock Texas State History Museum is open its regular hours, 10 a.m. to 5 p.m.",
-   "url": "https://www.exploreatx.us/p/whats-open-closed-austin-new-years-eve-new-years-day-2027",
-   "label": "Explore ATX"
+   "text": "Showers, and maybe a thunderstorm, are likely tonight, mostly after midnight. Forecasters expect about a quarter to a half inch of rain in Austin, so it's a good night to stay cozy indoors.",
+   "url": "https://www.statesman.com/weather/article/austin-weather-new-years-eve-feels-like-spring-22602609.php",
+   "label": "Austin American-Statesman"
+  },
+  {
+   "text": "The free Gertrude Stein exhibition at UT's Harry Ransom Center closes January 11. Sunday, January 10 is the last day to visit, since the Center is closed on Mondays. A good one to plan with family.",
+   "url": "https://onestowatch.com/live/austin-weekend-events-january/",
+   "label": "Ones to Watch"
+  },
+  {
+   "text": "The outdoor Ice Rodeo skating rink at the Four Seasons Hotel, by Lady Bird Lake, stays open through Sunday, January 3. Several local guides list it as one of the last winter treats of the holiday season.",
+   "url": "https://theaustinnewsletter.com/guides/things-to-do-in-austin-in-january",
+   "label": "The Austin Newsletter"
   }
  ],
  "sections": [
@@ -38,20 +38,6 @@
    "icon": "lamp",
    "subtitle": "Easy outings around town",
    "items": [
-    {
-     "title": "See the Zilker Tree on a quiet night",
-     "start": "2026-11-30",
-     "end": "2027-01-01",
-     "when": "Every evening, 6 to 10 pm, through Jan 1",
-     "place": "Zilker Park",
-     "blurb": "Quiet nights with free parking are the easiest, and it's lovely even from the car window. Come before the Trail of Lights crowds begin Dec 10.",
-     "chips": [
-      "Free",
-      "Free parking"
-     ],
-     "url": "https://www.austintexas.gov/parks/programs/zilker-holiday-tree",
-     "linkLabel": "More information"
-    },
     {
      "title": "The Light Park: drive-through Christmas lights",
      "start": "2026-11-06",
@@ -65,22 +51,6 @@
       "Priced per car"
      ],
      "url": "https://austinot.com/drive-through-christmas-lights-austin",
-     "linkLabel": "More information"
-    },
-    {
-     "title": "Longhorn Lights at UT Austin",
-     "start": "2026-12-14",
-     "end": "2027-01-01",
-     "when": "Nightly through Jan 1 · 5 to 10 pm",
-     "todayWhen": "Tonight, 5 to 10 pm",
-     "place": "The Drag on Guadalupe Street, UT Austin campus",
-     "blurb": "More than 400,000 burnt orange and white lights glow on 24 old oak trees, a cheerful sight for any Longhorn fan. Austin's event listings give the Guadalupe Street spot, so check UT's page before you go.",
-     "chips": [
-      "Free",
-      "Evening",
-      "Longhorn spirit"
-     ],
-     "url": "https://austinot.com/austin-picks-december-14-to-december-17-2026",
      "linkLabel": "More information"
     },
     {
@@ -780,7 +750,7 @@
   }
  ],
  "longhorns": {
-  "headline": "Hook 'em! Texas plays in the Rose Bowl tonight",
+  "headline": "Hook 'em! The Rose Bowl was moved to this afternoon at 3 p.m.",
   "last": {
    "us": "Texas",
    "usScore": 44,
@@ -788,13 +758,13 @@
    "themScore": 18,
    "date": "Saturday, Dec 19"
   },
-  "next": "Friday, Jan 1 at 7 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
+  "next": "Saturday, Jan 2 at 3 p.m. Central vs. No. 4 Wake Forest in the Rose Bowl in Pasadena, California, on ESPN",
   "lines": [
-   "The No. 5 Longhorns beat Boise State 44-18 in the first round of the College Football Playoff. Tonight's Rose Bowl is the quarterfinal.",
-   "Wake Forest is 12-1, and Texas is 11-3. Texas is favored by about 3½ points.",
-   "The weather is a big part of the story. One of the wettest Rose Bowl games on record is expected, and the Rose Bowl Parade was canceled because of the weather. Coach Sarkisian says the team has prepared for rainy conditions.",
-   "Bonus: the No. 2 Longhorns men's basketball team is 14-0 after a 97-66 win over East Texas A&M on Tuesday. They open SEC play at home tomorrow, Saturday, Jan. 2, at 5 p.m. Central on ESPN against No. 8 Florida."
+   "Last night's Rose Bowl was moved to today because of flooding storms in Pasadena. Yahoo Sports reports it's the first postponement in the game's 125-year history.",
+   "The No. 5 Longhorns (11-3) beat Boise State 44-18 in the first round and led 24-0 at halftime. Ryan Wingo caught three touchdown passes.",
+   "No. 4 Wake Forest is 12-1 and won the ACC title with a 34-31 win over Miami. The two schools have met only once before, a 41-0 Texas win in 1973.",
+   "Bonus: the No. 2 Longhorns men's basketball team (14-0) hosts No. 8 Florida at Moody Center at 5 p.m. Central today. That game is now on ESPN2, because ESPN is showing the Rose Bowl."
   ],
-  "url": "https://www.statesman.com/sports/longhorns/football/article/texas-vs-wake-forest-today-22605558.php"
+  "url": "https://sports.yahoo.com/mens-college-basketball/articles/texas-basketball-start-time-vs-013656677.html"
  }
 }
